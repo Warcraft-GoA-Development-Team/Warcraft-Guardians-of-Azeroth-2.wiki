@@ -1,6 +1,6 @@
 Hello! This article will attempt to explain how one can test and review upcoming features, bug fixes, etc. Don't forget that Keepers do not only find bugs, but they also give feedback. Feel free to share everything with us!
 # Cloning the Repository to your Computer
-First, you need to make sure you have the GitHub current version of the mod on your computer. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember the details on how to switch branches and view pull requests (PRs), it's very important for Keepers to know how to use these functions.
+First, you need to make sure you have the GitHub current version of the mod on your computer. You can learn how you can get it in [This Manual](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Getting-Early-Version). Remember the details on how to switch branches and view pull requests (PRs), it's very important for Keepers to know how to use these functions.
 
 # Finding Requested Reviews
 So, you have a GitHub account, the early version, and you're ready for testing! Most likely, someone has already requested your review. If it's not requested, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**. Also, you can visit this page by [Clicking Here](https://github.com/pulls/review-requested).

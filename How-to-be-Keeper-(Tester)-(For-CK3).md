@@ -48,7 +48,7 @@ Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clickin
 The preparations are finished. It's time to start the game and run the early version.
 
 # Testing Tips
-[Read information about the Console!](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Console-Tricks) If you know how to use the console correctly, it will significantly reduce testing time.
+[Read information about the Console!](https://ck3.paradoxwikis.com/Console_commands) If you know how to use the console correctly, it will significantly reduce testing time.
 
 # Writing Review
 After testing, it's time to write your feedback and mention found bugs.

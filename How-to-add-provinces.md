@@ -21,5 +21,5 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 - When we know where provinces are located, it's time to set cultures, religions and lieges in the spreadsheet:
   - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
   - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed
-- When everything is ready, run the tool the last time, open the game and check everything is correct.
+- When everything is ready, run the tool the last time, open the game and check it in-game.
 

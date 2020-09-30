@@ -15,4 +15,11 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
    - Find ` ` (space) and replace with `\t`.
 - Now you can copy these colour tags to `Warcraft-Guardians-of-Azeroth-2\_mapFiller\provinceDef.xls`. Copy colour tags at the end or somewhere in between in case you add provinces to an existing region (so all region provinces will be together).
 - After copying, set province IDs (the B column).
-- 
+- Now we need to find out where our provinces are located, so set them Test names (the F column) and lieges (the H-K columns).
+- Save the spreadsheet and run the Map Filler tool.
+- Open the game, new provinces should be there and you should be able to see their IDs.
+- When we know where provinces are located, it's time to set cultures, religions and lieges in the spreadsheet:
+  - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
+  - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed
+- When everything is ready, run the tool the last time, open the game and check everything is correct.
+

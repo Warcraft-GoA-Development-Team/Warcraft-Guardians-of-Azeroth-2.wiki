@@ -1,0 +1,9 @@
+- First, open `Warcraft-Guardians-of-Azeroth-2\map_data\provinces.png`.
+- Add new colours on the map (try to stick to one colour pallet per region).
+- Save everything, open the game.
+- It should report in `Documents\Paradox Interactive\Crusader Kings III\logs\error.log` which colours on the map are undefined. Thus you will find out colour tags you just added.
+- You may copy these colour tags and past in a new file where we will do some magic using Notepad++:
+   - Click Search > Find > Replace.
+   - Switch Search Mode to Extended.
+   - Find `)` and replace it with `\n`.
+   - Find `(` and replace with nothing.

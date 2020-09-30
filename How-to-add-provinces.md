@@ -2,7 +2,7 @@ We use [_**This Tool**_](https://forum.paradoxplaza.com/forum/threads/tool-map-f
 
 Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_commands#Debug_mode)
 
-Steps to add provinces:
+## Steps to add provinces:
 - First, open `Warcraft-Guardians-of-Azeroth-2\map_data\provinces.png`.
 - Add new colours on the map (try to stick to one colour pallet per region). Better don't do more than one region at a time. Otherwise, your work may become a mess.
 - Save everything, open the game.

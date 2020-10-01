@@ -4,22 +4,33 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 
 ## Steps to add provinces:
 - First, open `Warcraft-Guardians-of-Azeroth-2\map_data\provinces.png`.
+- Open `Warcraft-Guardians-of-Azeroth-2\_mapFiller\provinceDef.xls`
 - Add new colours on the map (try to stick to one colour pallet per region). Better don't do more than one region at a time. Otherwise, your work may become a mess.
-- Save everything, open the game.
-- It should report in `Documents\Paradox Interactive\Crusader Kings III\logs\error.log` which colours on the map are undefined. Thus you will find out colour tags you just added.
-- You may copy these colour tags and past in a new file where we will do some magic using Notepad++:
-   - Click _**Search > Find > Replace**_.
-   - Switch _**Search Mode**_ to _**Extended**_.
-   - Find `)` and replace it with `\n`.
-   - Find `(` and replace with nothing.
-   - Find ` ` (space) and replace with `\t`.
-- Now you can copy these colour tags to `Warcraft-Guardians-of-Azeroth-2\_mapFiller\provinceDef.xls`. Copy colour tags at the end or somewhere in between in case you add provinces to an existing region (so all region provinces will be together).
-- After copying, set province IDs (the B column).
-- Now we need to find out where our provinces are located, so set them Test names (the F column) and lieges (the H-K columns).
-- Save the spreadsheet and run the Map Filler tool.
-- Open the game, new provinces should be there and you should be able to see their IDs.
-- When we know where provinces are located, it's time to set cultures, religions and lieges in the spreadsheet:
-  - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
-  - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed
-- When everything is ready, run the tool the last time, open the game and check it in-game.
 
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/nfsm1mN/image.png)
+
+</details>
+
+- Copy the colour you just added to `provinceDef.xls`. You can add this at the end or in between of other provinces in case you add a province to an existing region.
+- After copying, set province ID (the B column), lieges, culture, religion, etc.
+  - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
+  - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed.
+
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/hDB71kH/image.png)
+
+</details>
+
+- When everything is ready, run the tool, open the game and test it.
+
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/b1H76ZB/image.png)
+
+</details>

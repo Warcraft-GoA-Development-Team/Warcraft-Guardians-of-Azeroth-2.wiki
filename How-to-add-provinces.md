@@ -39,10 +39,12 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 ## Troubleshooting
 _**Trouble:**_
 Province names disappeared from `definition.csv`.
+
 _**Solution:**_
 Most likely you have some colours undefined. Check `Documents\Paradox Interactive\Crusader Kings III\logs\error.log`. Look for `Undefined colors:`message.
 
 _**Trouble:**_
 The game crashes.
+
 _**Solution:**_
 Most likely titles of the same rank (barony and barony, county and county) have the same name. Look at just added titles for duplications.

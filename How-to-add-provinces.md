@@ -11,7 +11,6 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 <summary>Images</summary>
 
 ![](https://i.ibb.co/nfsm1mN/image.png)
-![](https://i.ibb.co/vH5Yj9S/image.png)
 
 </details>
 
@@ -33,5 +32,6 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 <summary>Images</summary>
 
 ![](https://i.ibb.co/b1H76ZB/image.png)
+![](https://i.ibb.co/vH5Yj9S/image.png)
 
 </details>

@@ -4,8 +4,8 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 
 ## Steps to add provinces:
 - First, open `Warcraft-Guardians-of-Azeroth-2\map_data\provinces.png`.
-- Open `Warcraft-Guardians-of-Azeroth-2\_mapFiller\provinceDef.xls`
-- Add new colours on the map (try to stick to one colour pallet per region). Better don't do more than one region at a time. Otherwise, your work may become a mess.
+- Open `Warcraft-Guardians-of-Azeroth-2\_mapFiller\provinceDef.xls`.
+- Add new colours on the map (try to stick to one colour pallet per region). Better don't do more than one region at a time. Otherwise, your work may become a mess. The average province size is 40x40 pixels.
 
 <details>
 <summary>Images</summary>

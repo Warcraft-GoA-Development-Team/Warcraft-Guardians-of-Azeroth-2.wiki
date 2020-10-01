@@ -15,7 +15,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 </details>
 
 - Copy the colour you just added to `provinceDef.xls`. You can add this at the end or in between of other provinces in case you add a province to an existing region.
-- After copying, set province ID (the B column), lieges, culture, religion, etc.
+- After copying, set province ID (the B column), lieges, culture, religion, etc. _**DO NOT**_ use the same name for titles of the same rank (barony and barony, county and county).
   - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
   - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed.
 
@@ -35,3 +35,5 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 ![](https://i.ibb.co/vH5Yj9S/image.png)
 
 </details>
+
+## Troubleshooting

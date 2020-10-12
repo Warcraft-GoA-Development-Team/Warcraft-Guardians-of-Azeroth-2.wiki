@@ -10,7 +10,7 @@ Read [These Basics](https://help.github.com/en/desktop/contributing-to-projects/
 If you work on new features or want to know more, you better read [This](https://help.github.com/en/desktop/contributing-to-projects). It explains how to work with different repositories, open pull requests and more.
 
 # Rules and Guidelines
-Before starting any work, I would recommend you reading [These Rules](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Rules) and [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Guidelines), they can help you avoid problems and give important information about different aspects.
+Before starting any work, I would recommend you reading [These Rules](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Rules-(For-CK3)) and [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Guidelines-(For-CK3)), they can help you avoid problems and give important information about different aspects.
 
 # Learning all the Aspects of GitHub
 If you're a developer who works on big features, you better know all GitHub's tools. I would recommend reading these guides:

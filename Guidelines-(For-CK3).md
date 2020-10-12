@@ -75,6 +75,9 @@ female_names = {
 1. If you plan to add new characters, we **RECOMMEND TO** take a look at [This How To Create Dynasty](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/How-to-create-dynasty-or-characters) guidelines.
 2. **TRY NOT TO** make character attributes higher than 25 (35 maximum). Having a higher value than this breaks certain vanilla events and balance.
 
+# Province/Title Guidelines:
+1. How to add provinces is explained [Here](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-add-provinces).
+
 # Localization Guidelines:
 1. **TRY TO** add new localization at the end of the file.
 2. **TRY TO** to write the localization of decision names, modifier names, event titles, trait names etc. while following these rules:

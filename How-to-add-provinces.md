@@ -5,7 +5,10 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 ## Steps to add provinces:
 - First, open `Warcraft-Guardians-of-Azeroth-2\map_data\provinces.png`.
 - Open `Warcraft-Guardians-of-Azeroth-2\_mapFiller\provinceDef.xls`.
-- Add new colours on the map (try to stick to one colour pallet per region). Better don't do more than one region at a time. Otherwise, your work may become a mess. The average province size is 35x35 - 25x25 pixels. You must use _**GIMP**_. Don't use tools except for _**Pencil**_ and _**Bucket Fill**_ with _**Dissolve**_ Mode.
+- Add new colours on the map (try to stick to one colour pallet per region). Better don't do more than one region at a time. Otherwise, your work may become a mess.
+   - The average province size is 35x35 - 25x25 pixels.
+   - You must use _**GIMP**_.
+   - Don't use tools except for _**Pencil**_ and _**Bucket Fill**_ with _**Dissolve**_ Mode.
 
 <details>
 <summary>Images</summary>
@@ -18,6 +21,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 - After copying, set province ID (the B column), lieges, culture, religion, etc. _**DO NOT**_ use the same name for titles of the same rank (barony and barony, county and county).
   - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
   - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed.
+  - Each county should have 3-5 baronies.
 
 <details>
 <summary>Images</summary>

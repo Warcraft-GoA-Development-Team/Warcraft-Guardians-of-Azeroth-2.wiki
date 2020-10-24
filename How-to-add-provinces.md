@@ -25,10 +25,11 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
   ![](https://i.ibb.co/4VQq7mY/image.png)
 
 </details>
+
 - After copying, set province ID (the B column), lieges, culture, religion, etc. _**DO NOT**_ use the same name for titles of the same rank (barony and barony, county and county).
   - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
   - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed.
-  - Each county should have 3-5 baronies.
+  - Each county should have 3-4 baronies. If it's a highly-developed province, it may have 4-5 baronies.
 
 <details>
 <summary>Images</summary>

@@ -30,6 +30,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
   - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
   - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed.
   - Each county should have 3-4 baronies. If it's a highly-developed province, it may have 4-5 baronies.
+  - Name baronies short, using 1 or 2 words. Avoid names like Forest of Shadows. Words in the name must start with a capital letter.
 
 <details>
 <summary>Images</summary>

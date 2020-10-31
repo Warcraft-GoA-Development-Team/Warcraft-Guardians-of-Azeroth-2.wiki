@@ -9,9 +9,17 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
    - The average province size is 35x35 - 25x25 pixels.
    - You must use _**GIMP**_.
    - Don't use tools except for _**Pencil**_ and _**Bucket Fill**_ with _**Dissolve**_ Mode.
+   - I recommend drawing outlines on a separate layer first.
 
 <details>
-<summary>Images</summary>
+<summary>Outlines</summary>
+
+![](https://i.ibb.co/wNX0bFb/image.png)
+
+</details>
+
+<details>
+<summary>Picking Colour</summary>
 
 ![](https://i.ibb.co/nfsm1mN/image.png)
 
@@ -32,6 +40,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
   - Each county should have 3-4 baronies. If it's a highly-developed province, it may have 4-5 baronies.
   - Name baronies short, using 1 or 2 words. Avoid names like Forest of Shadows. Words in the name must start with a capital letter.
   - If the province is tribal (U is capital holding), it must have only one tribe.
+  - If the province isn't tribal
 
 <details>
 <summary>Images</summary>

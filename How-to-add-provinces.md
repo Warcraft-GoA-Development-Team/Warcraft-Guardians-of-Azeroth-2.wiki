@@ -9,7 +9,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
    - The average province size is 35x35 - 25x25 pixels.
    - You must use _**GIMP**_.
    - Don't use tools except for _**Pencil**_ and _**Bucket Fill**_ with _**Dissolve**_ Mode.
-   - I recommend drawing outlines on a separate layer first.
+   - I recommend drawing outlines (black line - baronies, white line - counties) on separate layers first.
 
 <details>
 <summary>Outlines</summary>

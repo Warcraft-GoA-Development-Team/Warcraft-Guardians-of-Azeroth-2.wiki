@@ -50,6 +50,11 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 
 </details>
 
+## Pushing to GitHub
+Separate this into 2 commits:
+- The first one contains only `provinceDef.xls` without writing _**GDC**_ in the commit comment.
+- The second one contains `provinces.png` and generated contents with _**GDC**_ written in the commit comment.
+
 ## Troubleshooting
 _**Trouble:**_
 Province names disappeared from `definition.csv`.

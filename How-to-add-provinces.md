@@ -14,7 +14,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 <details>
 <summary>Outlines</summary>
 
-![](https://i.ibb.co/wNX0bFb/image.png)
+![](https://i.ibb.co/pxBBGYz/image.png)
 
 </details>
 

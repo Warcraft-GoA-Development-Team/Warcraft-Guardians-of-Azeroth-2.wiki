@@ -82,5 +82,8 @@ female_names = {
 1. **TRY TO** add new localization at the end of the file.
 2. **TRY TO** to write the localization of decision names, modifier names, event titles, trait names etc. while following these rules:
    - Capitalize nouns, verbs and adjectives. Example: `Use Poisonous Gas`, `Conjured Food for Poor`.
-   - Skip articles except `the` article when it is the only object in the world. Normal examples: `Subdue Void Creature`, `Increases §GDeath Knight Level Up Chance§!`. Examples with `the`: `Restore the Empire of Zul`, `Join the Black Empire`.
+   - Skip articles:
+     - Except `the` article when it is the only object in the world or a proper noun.
+     - Unless the article is important to the meaning.
+     - Examples: `Subdue Void Creature`, `Increases §GDeath Knight Level Up Chance§!`, `Restore the Empire of Zul`, `Join the Black Empire`, `All Means to an End`.
    - Write them as short and as concise as possible.

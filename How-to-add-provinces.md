@@ -75,4 +75,4 @@ _**Trouble:**_
 The game crashes.
 
 _**Solution:**_
-Most likely titles of the same rank (barony and barony, county and county) have the same name. Look at just added titles for duplications.
+Most likely titles of the same rank (barony and barony, county and county) have the same name. Check `Documents\Paradox Interactive\Crusader Kings III\logs\error.log`. Look for `gamestate.cpp:2739` error.

@@ -2,7 +2,8 @@ Hello! Here you will find a list of rules that we follow in order not to break a
 
 # General Rules:
 1. **NEVER** commit directly to `master` except for in special circumstances. Anything that is in the `master` branch is ready for deployment. So, we must create separate branches and test them before implementing them into `master` or we may end up with an undeployable and broken `master`.
-2. **ALWAYS** add a list of changes (Changelog:) of your branch in the initial pull request comment. [Visit This Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/pull/870) to see an example.
-3. **ALWAYS** mention how to test your features/fixes. If you changed some event, explain how to fire it etc. Visit [This Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/pull/948) and [This Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/pull/856) to see an example.
-4. **ALWAYS** describe commits clearly, so that the commit can be used to compile larger logs and patch notes. Visit [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Commit-Commenting-Guidelines) to get more information.
-5. If your pull request is currently a work in progress and requires more commits before review/finalization, **ALWAYS** write in "_**WIP**_" at the end of your pull request title. This will have GitHub mark it as a pull request that should not be merged yet.
+2. **ALWAYS** describe commits clearly, so that the commit can be used to compile larger logs and patch notes. Visit [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Commit-Commenting-Guidelines) to get more information.
+
+# Pull Request Rules:
+1. **ALWAYS** add a list of changes (Changelog:) of your branch in the initial pull request comment. [Visit This Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/pull/870) to see an example.
+2. **ALWAYS** mention how to test your features/fixes. If you changed some event, explain how to fire it etc. Visit [This Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/pull/948) and [This Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/pull/856) to see an example.

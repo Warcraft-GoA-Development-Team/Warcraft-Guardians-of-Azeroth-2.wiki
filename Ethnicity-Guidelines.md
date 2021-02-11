@@ -1,6 +1,7 @@
 On this page, we will explain everything you need to know to edit ethnicities.
 
 The ethnicity files are located in `mod\Warcraft-Guardians-of-Azeroth-2\common\ethnicities` and sorted in files by race.
+
 The first thing to mention, these files update on the change, so you don't have to reload the game to see them affect the Ruler Designer.
 
 ## Scripted Values

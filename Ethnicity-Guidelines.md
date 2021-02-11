@@ -77,6 +77,7 @@ In `00_ethnicities_templates.txt` these genes have `@blend3min`, `@blend1max`, `
 After you set the gene, its variation, and name, randomize a few characters in the Ruler Designer to see if the gene varies the way you want.
 
 ### Colors
+There are 3 color genes: `skin_color`, `eye_color`, `hair_color`.
 Every color is actually a set of coordinates of the pallet you see in the Ruler Designer. 0 X and 0 Y will pick the color of the top-left corner. 1 X and 1 Y will pick the color of the bottom-right corner.
 
 <details>

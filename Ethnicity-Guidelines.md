@@ -5,7 +5,12 @@ The ethnicity files are located in `mod\Warcraft-Guardians-of-Azeroth-2\common\e
 ## Scripted Values
 When you open such a file in any text editor like [Notepad++](https://notepad-plus-plus.org/downloads/), the first lines you will see are scripted values. They always start with `@`.
 
+<details>
+<summary>Images</summary>
+
 ![](https://i.ibb.co/fkxyyBV/image.png)
+
+</details>
 
 Usually, these values are color coordinates the races share across the files like the shades of the blue eye color.
 

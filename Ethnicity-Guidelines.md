@@ -20,14 +20,18 @@ There may be a few ethnicities in the file, but all ethnicities share the same t
 ```
 <Ethnicity_Name> = {
 	template = "ethnicity_template"
+	<Color_Name> = {
+		<Color Chance> = { <X Min (0-1)> <Y Min (0-1)> <X Max (0-1)> <Y Max (0-1)> }
+	}
 	<Gene_Name> = {
 		<Gene Chance> = { name = <Gene_Variation> range = { <Min Number (0-1)> <Max Number (0-1)>
 	}
-	<More Genes Here>
+	<More Genes and Colors Here>
 }
 ```
 `ethnicity_template` is a basic template that looks like a human, but you can put any ethnicity you want. It's useful when you create a race variation of some original race.
 
+### Genes
 If you wonder how to find out `Gene_Name` and `Gene_Variation`, open `mod\Warcraft-Guardians-of-Azeroth-2\common\ethnicities\00_ethnicities_templates.txt`. That's the file of the basic human template we talked about. It has one nice feature, it has ALL genes listed. So it's possible to find out the real gene name. Usually, it has the same keywords the gene has in the Ruler Designer so it should be easy.
 
 Need to mention that many genes have 2 gene variations: one for positive and one for negative.
@@ -60,3 +64,13 @@ In `00_ethnicities_templates.txt` these genes have `@neg3_min`, `@pos1_min`, `@p
 `1` of the negative means 0% the Ruler Designer's slider.
 `1` of the positive means 100% the Ruler Designer's slider.
 `0` of both variations means 50% of the Ruler Designer's slider.
+
+### Colors
+Every color is actually a set of coordinates of the pallet you see in the Ruler Designer.
+
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/v43YCdv/image.png)
+
+</details>

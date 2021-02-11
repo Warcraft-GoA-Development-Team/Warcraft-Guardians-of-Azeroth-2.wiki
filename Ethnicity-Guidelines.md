@@ -51,7 +51,7 @@ Such genes may have a weird `range`, so you must know what you deal with. There 
 1) Both positive and negative variations vary from `-1` to `1`.
 `-1` means 0% of the Ruler Designer's slider.
 `1` means 100% of the Ruler Designer's slider.
-In `00_ethnicities_templates.txt` these genes have `@neg3_min`, `@pos1_min`, `@pos1_max`, in their ranges.
+In `00_ethnicities_templates.txt` these genes have `@neg3_min`, `@pos1_min`, `@pos1_max`, in their `range`s.
 
 <details>
 <summary>Images</summary>
@@ -64,9 +64,19 @@ In `00_ethnicities_templates.txt` these genes have `@neg3_min`, `@pos1_min`, `@p
 `1` of the negative means 0% the Ruler Designer's slider.
 `1` of the positive means 100% the Ruler Designer's slider.
 `0` of both variations means 50% of the Ruler Designer's slider.
+In `00_ethnicities_templates.txt` these genes have `@blend3min`, `@blend1max`, `@blend2min`, in their `range`s.
+
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/WkqhYxj/image.png)
+
+</details>
+
+After you set the gene, its variation, and name, randomize a few characters in the Ruler Designer to see if the gene varies the way you want.
 
 ### Colors
-Every color is actually a set of coordinates of the pallet you see in the Ruler Designer.
+Every color is actually a set of coordinates of the pallet you see in the Ruler Designer. 0 X and 0 Y will pick the color of the top-left corner. 1 X and 1 Y will pick the color of the bottom-right corner.
 
 <details>
 <summary>Images</summary>

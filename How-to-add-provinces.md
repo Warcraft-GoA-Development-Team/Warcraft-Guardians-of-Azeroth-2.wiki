@@ -40,7 +40,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
   - Each county should have 3-4 baronies. If it's a highly-developed province, it may have 4-5 baronies.
   - Name baronies short, using 1 or 2 words. Avoid names like Forest of Shadows. Words in the name must start with a capital letter.
   - If the province is tribal (U is capital holding), it must have only one tribe.
-  - If the province isn't tribal
+  - If the province isn't tribal, it shouldn't have 3 castles or cities. There should be diversity.
 
 <details>
 <summary>Images</summary>

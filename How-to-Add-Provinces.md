@@ -6,7 +6,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 - First, open `Warcraft-Guardians-of-Azeroth-2\map_data\provinces.png`.
 - Open `Warcraft-Guardians-of-Azeroth-2\_mapFiller\provinceDef.xls`.
 - Add new colours on the map (try to stick to one colour pallet per region). Better don't do more than one region at a time. Otherwise, your work may become a mess.
-   - The average province size is 35x35 - 30x30 pixels.
+   - The average province size is 40x40 - 30x30 pixels.
    - You must use _**GIMP**_.
    - Don't use tools except for _**Pencil**_ and _**Bucket Fill**_ with _**Dissolve**_ Mode.
    - I recommend drawing outlines (black line - baronies, white line - counties) on separate layers first.

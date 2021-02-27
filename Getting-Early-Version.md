@@ -11,7 +11,7 @@ Install GitHub Desktop with the installer.
 
 </details>
 
-3) Click on “Clone Repository” (Ctrl+Shift+O, if you're already in the main menu and don't see this window like on the screenshot below).
+3) Click on _**Clone Repository**_ (Ctrl+Shift+O, if you're already in the main menu and don't see this window like on the screenshot below).
 
 <details>
 <summary>Images</summary>
@@ -20,7 +20,7 @@ Install GitHub Desktop with the installer.
 
 </details>
 
-4) Click “URL” and copy/paste in the following…
+4) Click _**URL**_ and copy/paste in the following…
 
 ```Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2```
 
@@ -28,7 +28,7 @@ Install GitHub Desktop with the installer.
 
 ```C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod```
 
-6) Check your Local path, it must show…
+6) Check your _**Local path**_, it must show…
 
 ```C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2```
 
@@ -41,7 +41,7 @@ Install GitHub Desktop with the installer.
 
 </details>
 
-7) Click “Clone” and wait till the cloning is finished.
+7) Click _**Clone**_ and wait till the cloning is finished.
 8) Copy `Warcraft-Guardians-of-Azeroth-2.mod`, located in the just downloaded `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2` folder, to the `Crusader Kings III\mod` folder.
 9) Open the launcher, click Manage Mods or Add Mods, check Warcraft: Guardians of Azeroth Reforged.
 

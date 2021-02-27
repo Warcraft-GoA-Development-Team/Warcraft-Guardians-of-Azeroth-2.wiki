@@ -11,7 +11,7 @@ Install GitHub Desktop with the installer.
 
 </details>
 
-3) Click on _**Clone Repository**_ (Ctrl+Shift+O, if you're already in the main menu and don't see this window like on the screenshot below).
+3) Click on _**Clone Repository**_ (**Ctrl+Shift+O,** if you're already in the main menu and don't see this window like on the screenshot below).
 
 <details>
 <summary>Images</summary>

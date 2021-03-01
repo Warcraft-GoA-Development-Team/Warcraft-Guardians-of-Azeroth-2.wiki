@@ -8,7 +8,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 - Add new colours on the map (try to stick to one colour pallet per region). Better don't do more than one region at a time. Otherwise, your work may become a mess.
    - The average province size is 40x40 - 30x30 pixels.
    - We recommend using _**GIMP**_.
-      - If using _**Photoshop**_, make sure you only use the _**Pencil Tool**_ and _**Pencil Mode**_ on Eraser so there's no anti-aliasing. All colors must be uniform with hard edges. Verify all your files are saved as 24-bit or 32-bit PNG _(right-click -> Properties -> Details -> Bit  depth)_.
+      - If using _**Photoshop**_, make sure you only use _**Pencil Tool**_ (and _**Pencil Mode**_ on Eraser) so there's no anti-aliasing. All colors must be uniform with hard edges. Verify all your files are saved as 24-bit or 32-bit PNG _(right-click -> Properties -> Details -> Bit  depth)_.
    - Don't use tools except for _**Pencil**_ and _**Bucket Fill**_ with _**Dissolve**_ Mode.
    - I recommend drawing outlines (black line - baronies, white line - counties) on separate layers first.
 

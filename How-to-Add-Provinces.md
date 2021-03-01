@@ -36,6 +36,8 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 
 - Copy the colour you just added to `provinceDef.xls`. You can add this at the end or in between of other provinces in case you add a province to an existing region.
   - Make sure you copy colours in RGB 0-255 format.
+  - Try to keep the original provinces, don't remove them completely from the map. It may cause conflicts and errors in the future.
+
 <details>
 <summary>Images</summary>
 

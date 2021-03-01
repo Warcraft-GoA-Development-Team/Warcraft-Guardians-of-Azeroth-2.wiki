@@ -1,6 +1,6 @@
 We use [_**This Tool**_](https://forum.paradoxplaza.com/forum/threads/tool-map-filler-for-ck3.1425283/page-2), so take a look. It should explain a lot before starting.
 
-After you place it in some folder, you have to open `config.properties` and edit `moddirectory` and `installdir` paths to your like on this example:
+After you place the tool in some folder, you have to open `config.properties` and edit `moddirectory` and `installdir` paths to your like on this example:
 <details>
 <summary>Images</summary>
 

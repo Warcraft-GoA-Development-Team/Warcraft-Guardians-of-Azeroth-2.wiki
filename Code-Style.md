@@ -24,7 +24,7 @@ any_courtier = {
 2. `is_ai`, `is_adult`, `is_incapable`, `is_imprisoned`.
 3. `is_ruler`, `is_landed`, `is_independent_ruler`, `is_mercenary_company`, `is_holy_order`, Government triggers, tier triggers, `is_at_war`.
 4. `character`, `in_diplomatic_range`.
-5. Flags/traits/modifiers working as cooldowns, attempt limits, and other blockers.
+5. Cooldowns, attempt limits, and other blockers.
 6. Being type (`being_` traits) , race (`creature_` traits), religion, culture, other traits.
 7. Wealth, piety, prestige, and user variables.
 8. Other conditions.
@@ -59,54 +59,33 @@ any_courtier = {
 </details>
 
 ## [Commands](https://ck2.paradoxwikis.com/Commands)
-1. `show_scope_change`, `save_event_target_as`.
-2. Flags/traits/modifiers working as cooldowns, attempt limits and other blockers.
-3. Being type (`being_` traits) , race (`creature_` traits), class (`class_` traits), mana effects (`remove_<5-1>_mana_effect`, `add_<5-1>_mana_effect`), religion, culture, other traits.
-4. Wealth, piety, prestige, society currency, offmap currency and user variables.
+1. `save_scope_as`, `set_variable`, and other saves/sets that will be needed further in effect.
+2. Cooldowns, attempt limits, and other blockers.
+3. Being type (`being_` traits), race (`creature_` traits), religion, culture, other traits.
+4. Wealth, piety, prestige, and user variables.
 5. Other effects.
-6. Event firing (character_event etc.).
+6. Event firing (`trigger_event`).
 7. `death`
 
 <details>
 <summary>Example</summary>
 
 ```
-save_event_target_as = target_test
+save_scope_as = target_test
 
-add_trait = class_warlock_6
-remove_3_mana_effect = yes
-culture = gilnean
+culture = culture:gilnean
 
-death = { death_reason = death_execution killer = ROOT }
+death = { death_reason = death_execution killer = root }
 
 random_courtier = {
-	show_scope_change = yes
+	add_character_flag = placeholder_ongoing_flag
 	
-	set_character_flag = placeholder_ongoing_flag
-	
-	wealth = 1500
+	add_gold = 1500
 
-	character_event = { id = TEST.10 }
+	trigger_event = TEST.10
 }
 ```
 </details>
 
-## [Modifiers](https://ck2.paradoxwikis.com/Modifiers)
-Utilize the order given in [this article](https://ck2.paradoxwikis.com/Modifiers) while leaving a gap between modifiers similar to how they are sectioned off. For example, there should be a gap between **"Character Attribute Modifiers"** and **"Realm Modifiers"**.
-
-<details>
-<summary>Example</summary>
-
-```
-diplomacy = 2
-combat_rating = 10
-
-demesne_size = 2
-vassal_limit = 1
-
-build_cost_modifier = 0.2
-
-vassal_opinion = 10
-general_opinion = 10
-```
-</details>
+## [Modifiers](https://ck3.paradoxwikis.com/Modifier_list)
+So far, there's no style.

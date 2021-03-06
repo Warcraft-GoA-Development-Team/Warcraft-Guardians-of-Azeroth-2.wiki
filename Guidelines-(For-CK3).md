@@ -8,8 +8,9 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 
 # Scripting Guidelines:
 1. We **RECOMMEND TO** use Notepad++ for scripting. In [these Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
-2. When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
-3. If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines.
+2. We **RECOMMEND TO** follow [this Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.
+3. When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
+4. If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines.
 <details>
 <summary>Example</summary>
 

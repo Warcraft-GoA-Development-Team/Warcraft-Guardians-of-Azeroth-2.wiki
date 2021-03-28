@@ -82,6 +82,9 @@ female_names = {
 # Province/Title Guidelines:
 1. How to add provinces is explained [Here](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-add-provinces).
 
+# Ethnicity Guidelines:
+1. They have [Their Own Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Ethnicity-Guidelines).
+
 # Localization Guidelines:
 1. **TRY TO** add new localization at the end of the file.
 2. **TRY TO** to write the localization of decision names, modifier names, event titles, trait names etc. while following these rules:

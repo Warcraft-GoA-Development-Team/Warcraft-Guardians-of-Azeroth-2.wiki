@@ -1,4 +1,4 @@
-Hello! Here you will find a list of rules that we follow in order not to break anything. _**Please read them very carefully before starting work. You may not read things not related to you: you may skip flag rules if you work on localization.**_
+Hello! Here you will find a list of rules that we follow in order not to break anything. _**Please read them very carefully before starting work. You may not read rules not related to your work.**_
 
 # General Rules:
 1. **NEVER** commit directly to `master` except for in special circumstances. Anything that is in the `master` branch is ready for deployment. So, we must create separate branches and test them before implementing them into `master` or we may end up with an undeployable and broken `master`.

@@ -1,4 +1,4 @@
-# WIP
+A collection of different sources and guides that can help you.
 
 https://discord.com/channels/735413460439007241/735413460766163113/750430733331333292
 

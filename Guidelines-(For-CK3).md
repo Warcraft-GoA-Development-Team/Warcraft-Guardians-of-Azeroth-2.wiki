@@ -82,6 +82,9 @@ female_names = {
 # Province/Title Guidelines:
 1. How to add provinces is explained [Here](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-add-provinces).
 
+# Model Guidelines:
+1. They have [Their Own Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines).
+
 # Ethnicity Guidelines:
 1. They have [Their Own Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Ethnicity-Guidelines).
 

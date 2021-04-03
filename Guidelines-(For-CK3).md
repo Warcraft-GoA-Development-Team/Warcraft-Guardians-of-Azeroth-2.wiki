@@ -1,5 +1,7 @@
 Hello! Here you will find tips or not very strict rules that we follow to make our work easier. _**You may not read guidelines not related to your work.**_
 
+CK3 Wiki has [Modding Articles](https://ck3.paradoxwikis.com/Category:Modding) explaining many modding subjects. Read the ones related to your work.
+
 # General Guidelines:
 1. If you want to commit changes that **aren't yours**, **are completely generated**, **moved from one place to another** or contain a lot of **deleted lines**, **commented out lines**, please **TRY TO** write in "_**(GDC)**_" at the end of your commit message.
 2. **TRY TO** talk to reviewers! When you fix a bug or implement a feature mentioned in the review, say to everyone on GitHub it's fixed or implemented!

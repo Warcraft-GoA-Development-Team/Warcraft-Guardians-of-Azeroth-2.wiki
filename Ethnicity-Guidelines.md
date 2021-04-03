@@ -4,6 +4,10 @@ The ethnicity files are located in `mod\Warcraft-Guardians-of-Azeroth-2\common\e
 
 The first thing to mention, these files update on the change, so you don't have to reload the game to see them affect the Ruler Designer.
 
+# Documentations
+### [Height Conversion](https://docs.google.com/spreadsheets/d/1FdPTeaHegaMOoimYUPWNuMl69vcJ6F-2vBmc1ZuxH3g/edit?usp=sharing)
+A spreadsheet that converts a lore height into a relative height that can be used in CK3 genes.
+
 ## Scripted Values
 When you open such a file in any text editor like [Notepad++](https://notepad-plus-plus.org/downloads/), the first lines you will see are scripted values. They always start with `@`.
 

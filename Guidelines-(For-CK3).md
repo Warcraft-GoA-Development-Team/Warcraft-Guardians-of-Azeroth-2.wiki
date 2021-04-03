@@ -100,3 +100,4 @@ female_names = {
      - Unless the article is important to the meaning.
      - Examples: `Subdue Void Creature`, `Increases §GDeath Knight Level Up Chance§!`, `Restore the Empire of Zul`, `Join the Black Empire`, `All Means to an End`.
    - Write them as short and as concise as possible.
+4. Don't change `localization\english\wc_custom_titles_l_english.yml`. It's a generated file. If you want to override localization from it, add it into `localization\replace\english\wc_title_replacements_l_english.yml`. If you work on other language translation, you don't need to copy the `wc_title_replacements` file because you may just copy the `wc_custom_titles` file.

@@ -95,7 +95,7 @@ You can even suggest some specific change to the line you selected by clicking o
 </details>
 
 ### Filtering Localization Files
-If your goal is to proofread localization, you can filter files. Being on the _**Files changed**_ page, click on **_File filter..._** and deselect all the file types except **_.yml_**. It will hide all the files except localization ones.
+If your goal is to proofread localization, you can filter files. Being on the _**Files changed**_ page, click on **_File filter..._** and deselect all the file types except `.yml`. It will hide all the files except localization ones.
 
 <details>
 <summary>Images</summary>

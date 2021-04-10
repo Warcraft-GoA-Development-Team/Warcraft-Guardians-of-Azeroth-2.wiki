@@ -41,6 +41,13 @@ If something isn't clear or you want to speak about the issue, you can use the c
 
 Finally, once you feel you want to work on this issue, assign yourself by clicking the _**Assigners**_ and finding you in the list.
 
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/3vLcLbb/image.png)
+
+</details>
+
 # Opening Branch and PR
 We separate features from each other on things called [Branches](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/managing-branches). So once you take some task, you can open a new branch for it or switch to an existing one.
 

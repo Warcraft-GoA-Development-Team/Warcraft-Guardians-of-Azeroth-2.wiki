@@ -68,8 +68,3 @@ female_names = {
 
 # Event Guidelines:
 1. **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.
-
-# Character Guidelines:
-1. If you plan to add new characters, we **RECOMMEND TO** take a look at [This How To Create Dynasty](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/How-to-create-dynasty-or-characters) guidelines.
-2. **TRY NOT TO** make character attributes higher than 25 (35 maximum). Having a higher value than this breaks certain vanilla events and balance.
-3. How to assign DNAs and create character's looks are explained [Here](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-To-Assign-DNAs-(Portraits)-To-Characters).

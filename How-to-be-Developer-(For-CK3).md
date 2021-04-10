@@ -23,6 +23,7 @@ Finally, once you feel you want to work on this issue, assign yourself by clicki
 
 # Guidelines
 Before starting work, I would recommend you to read the guidelines for your field. It has the information you will need.
+- [Github and General Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Github-and-General-Guidelines), guidelines explaining how to search files and commit to GitHub.
 
 ## Coder
 - [Coder Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines), your main guidelines.

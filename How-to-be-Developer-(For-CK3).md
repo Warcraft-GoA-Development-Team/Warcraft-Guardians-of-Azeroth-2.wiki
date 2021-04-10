@@ -20,6 +20,19 @@ If something isn't clear or you want to speak about the issue, you can use the c
 
 Finally, once you feel you want to work on this issue, assign yourself by clicking the _**Assigners**_ and finding you in the list.
 
+# Opening Branch and PR
+We separate features from each other on things called [Branches](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/managing-branches). So once you take some task, you can open a new branch for it or switch to an existing one.
+
+Once you feel like your branch is done, open a [Pull Request](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/creating-an-issue-or-pull-request#creating-a-pull-request), write the changelog (it should be short and detailed enough), request reviews from the _**Testers**_, assign yourself and relevant labels, and create the PR.
+
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/LtdtfGQ/image.png)
+
+</details>
+
+Ping `CK3 Tester` in the `ck3-testing` channel of our Discord.
 
 # Guidelines
 Before starting work, I would recommend you to read the guidelines for your field. It has the information you will need.

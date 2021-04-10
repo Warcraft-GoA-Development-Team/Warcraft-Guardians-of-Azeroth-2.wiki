@@ -12,6 +12,13 @@ If you work on new features or want to know more, you better read [This](https:/
 # Picking Tasks
 We sort all our tasks as the [Issues](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/issues). You can use labels to find and sort tasks in your fields.
 
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/xzBhT2x/image.png)
+
+</details>
+
 If you're a new developer or looking for an easy task, we encourage you to sort issues with the _**good first issue**_ label. Here's the [Alternative Link](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/contribute).
 
 If you're a developer, you're free to open new issues you want to do in the future. It's a very useful tool!

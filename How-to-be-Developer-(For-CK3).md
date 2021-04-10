@@ -9,7 +9,7 @@ Read [These Basics](https://help.github.com/en/desktop/contributing-to-projects/
 
 If you work on new features or want to know more, you better read [This](https://help.github.com/en/desktop/contributing-to-projects). It explains how to work with different repositories, open pull requests and more.
 
-If you're familiar with other git client, we don't mind if you use yours instead.
+If you're familiar with another git client, we don't mind if you use yours instead.
 
 # Picking Tasks
 We sort all our tasks as the [Issues](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/issues). You can use labels to find and sort tasks in your fields.

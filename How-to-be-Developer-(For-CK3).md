@@ -16,7 +16,7 @@ If you're a new developer or looking for an easy task, we encourage you to sort 
 
 If you're a developer, you're free to open new issues you want to do in the future. It's a very useful tool!
 
-As something isn't clear or you want to speak about the issue, you can use the comment section on each issue.
+If something isn't clear or you want to speak about the issue, you can use the comment section on each issue.
 
 Finally, once you feel you want to work on this issue, assign yourself by clicking the _**Assigners**_ and finding you in the list.
 

@@ -1,5 +1,7 @@
 Hello! In this article, you will find the code style that we use for writing events, decisions, traits, etc. It is advisable to follow this style so that other developers can have an easier time interpreting your code.
 
+label:"good first issue" 
+
 # Order of Lines
 1. There should be gaps (empty lines) between the numbered groups written below. In essence, all conditions in the same number group will occur together in one code block.
 2. Inside new [Scopes](https://ck3.paradoxwikis.com/Scopes), the order begins anew.

@@ -24,20 +24,24 @@ Finally, once you feel you want to work on this issue, assign yourself by clicki
 # Guidelines
 Before starting work, I would recommend you to read the guidelines for your field. It has the information you will need.
 
-## Coders
+## Coder
 - [Coder Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines), your main guidelines.
 - [How to Add Provinces](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-Add-Provinces), if you don't mind drawing (you don't need art skills) new provinces.
 
-## 3D Artists
+## 3D Artist
 - [Model Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines), a bunch of sources on how to make the models for Paradox games. If something isn't clear, feel free to ask the team!
 
-## 2D Artists
+## 2D Artist
 - Your guidelines depend a lot on what task you do, so feel free to ask the team what and how they want.
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
 
 ## Cartographer
 - Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!
 - [Map Modding](https://ck3.paradoxwikis.com/Map_modding), explains how to tweak pretty much every part of the map, but if you have questions, feel free to ask the team.
+
+## Character Designer
+- [How To Assign DNAs (Portraits) To Characters](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-To-Assign-DNAs-(Portraits)-To-Characters), a full guide about creating DNAs for our characters.
+- [Ethnicity Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Ethnicity-Guidelines), a full guide about creating new ethnicity used to define how our races look.
 
 # Learning all the Aspects of GitHub
 If you're a developer who works on big features, you better know all GitHub's tools. I would recommend reading these guides:

@@ -32,7 +32,7 @@ Once you feel like your branch is done, open a [Pull Request](https://docs.githu
 
 </details>
 
-Ping `CK3 Tester` in the `ck3-testing` channel of our Discord.
+Ping _**CK3 Tester**_ in the `ck3-testing` channel of our Discord.
 
 # Guidelines
 Before starting work, I would recommend you to read the guidelines for your field. It has the information you will need.

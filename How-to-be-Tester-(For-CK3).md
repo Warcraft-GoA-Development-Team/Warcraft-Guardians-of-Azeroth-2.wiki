@@ -13,7 +13,7 @@ So, you have a GitHub account, the early version, and you're ready for testing! 
 
 </details>
 
-Here you can see Pull Requests where your review is needed. Clicking on them will open a PR. Do it now!
+Here you can see Pull Requests where your review is needed. Clicking on them will open a PR. If you're a new tester, I advise you to look for PRs labeled `good first testing`. Do it now!
 
 <details>
 <summary>Images</summary>

@@ -44,7 +44,7 @@ Before starting work, I would recommend you to read the guidelines for your fiel
 - [How To Assign DNAs (Portraits) To Characters](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-To-Assign-DNAs-(Portraits)-To-Characters), a full guide about creating DNAs for our characters.
 - [Ethnicity Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Ethnicity-Guidelines), a full guide about creating new ethnicity used to define how our races look.
 
-## Proofreaders and Translators
+## Proofreader and Translator
 - [https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Localization-Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Localization-Guidelines), guidelines explaining how the localization works and how we work with it.
 - [How to be Tester](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Tester-(For-CK3)), sometimes we ask you to review (proofread) localization. In such cases, you act as a tester who review only `.yml` files.
 

@@ -1,4 +1,4 @@
-Hello! Here we explain our guidelines about creating PRs and committing to the repository.
+Hello! Here we explain our guidelines about creating PRs, committing to the repository, and creating and editing text files.
 
 # Guidelines
 1. **NEVER** commit directly to `master` except for in special circumstances. Anything that is in the `master` branch is ready for deployment. So, we must create separate branches and test them before implementing them into `master` or we may end up with an undeployable and broken `master`.

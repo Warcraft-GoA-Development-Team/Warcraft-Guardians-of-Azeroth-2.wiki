@@ -12,17 +12,32 @@ If you work on new features or want to know more, you better read [This](https:/
 # Picking Tasks
 We sort all our tasks as the [Issues](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/issues). You can use labels to find and sort tasks in your fields.
 
-If you're a new or looking for an easy task, we encourage you to sort issues with the _**good first issue**_ label.
+If you're a new developer or looking for an easy task, we encourage you to sort issues with the _**good first issue**_ label. Here's the [Alternative Link](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/contribute).
 
-If you're a developer, you're free to open new issues you want to do in the future. It's very usefull tool!
+If you're a developer, you're free to open new issues you want to do in the future. It's a very useful tool!
 
 As something isn't clear or you want to speak about the issue, you can use the comment section on each issue.
 
 Finally, once you feel you want to work on this issue, assign yourself by clicking the _**Assigners**_ and finding you in the list.
 
-# Rules and Guidelines
-Before starting any work, I would recommend you reading [These Rules](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Rules-(For-CK3)) and [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Guidelines-(For-CK3)), they can help you avoid problems and learn important information about different aspects.
 
+# Guidelines
+Before starting work, I would recommend you to read the guidelines for your field. It has the information you will need.
+
+## Coders
+- [Coder Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines), your main guidelines.
+- [How to Add Provinces](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-Add-Provinces), if you don't mind drawing (you don't need art skills) new provinces.
+
+## 3D Artists
+- [Model Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines), a bunch of sources on how to make the models for Paradox games.
+
+## 2D Artists
+- Your guidelines depend a lot on what task you do, so feel free to ask the team what and how they want.
+- [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
+
+## Cartographer
+- Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!
+- [Map Modding](https://ck3.paradoxwikis.com/Map_modding), explains how to tweak pretty much every part of the map, but if you have questions, feel free to ask the team.
 
 # Learning all the Aspects of GitHub
 If you're a developer who works on big features, you better know all GitHub's tools. I would recommend reading these guides:

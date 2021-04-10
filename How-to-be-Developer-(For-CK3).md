@@ -29,7 +29,7 @@ Before starting work, I would recommend you to read the guidelines for your fiel
 - [How to Add Provinces](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-Add-Provinces), if you don't mind drawing (you don't need art skills) new provinces.
 
 ## 3D Artists
-- [Model Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines), a bunch of sources on how to make the models for Paradox games.
+- [Model Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines), a bunch of sources on how to make the models for Paradox games. If something isn't clear, feel free to ask the team!
 
 ## 2D Artists
 - Your guidelines depend a lot on what task you do, so feel free to ask the team what and how they want.

@@ -1,5 +1,6 @@
 Hello! Here we explain our guidelines about creating PRs and committing to the repository.
 
+# Guidelines
 1. **NEVER** commit directly to `master` except for in special circumstances. Anything that is in the `master` branch is ready for deployment. So, we must create separate branches and test them before implementing them into `master` or we may end up with an undeployable and broken `master`.
 2. **ALWAYS** describe commits clearly, so that the commit can be used to compile larger logs and patch notes. Visit [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Commit-Commenting-Guidelines) to get more information.
 3. **ALWAYS** add a list of changes (Changelog:) of your branch in the initial pull request comment. [Visit This Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/pull/870) to see an example.

@@ -1,15 +1,4 @@
-Hello! Here you will find tips or not very strict rules that we follow to make our work easier. _**You may not read guidelines not related to your work.**_
-
-CK3 Wiki has [Modding Articles](https://ck3.paradoxwikis.com/Category:Modding) explaining many modding subjects. Read the ones related to your work.
-
-# Province/Title Guidelines:
-1. How to add provinces is explained [Here](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-add-provinces).
-
-# Model Guidelines:
-1. They have [Their Own Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines).
-
-# Ethnicity Guidelines:
-1. They have [Their Own Page](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Ethnicity-Guidelines).
+Here we explain our guidelines about tweaking the localization.
 
 # Localization Guidelines:
 1. [A Wiki Page](https://ck3.paradoxwikis.com/Localization) explaining how localization works.

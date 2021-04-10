@@ -9,8 +9,20 @@ Read [These Basics](https://help.github.com/en/desktop/contributing-to-projects/
 
 If you work on new features or want to know more, you better read [This](https://help.github.com/en/desktop/contributing-to-projects). It explains how to work with different repositories, open pull requests and more.
 
+# Picking Tasks
+We sort all our tasks as the [Issues](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/issues). You can use labels to find and sort tasks in your fields.
+
+If you're a new or looking for an easy task, we encourage you to sort issues with the _**good first issue**_ label.
+
+If you're a developer, you're free to open new issues you want to do in the future. It's very usefull tool!
+
+As something isn't clear or you want to speak about the issue, you can use the comment section on each issue.
+
+Finally, once you feel you want to work on this issue, assign yourself by clicking the _**Assigners**_ and finding you in the list.
+
 # Rules and Guidelines
-Before starting any work, I would recommend you reading [These Rules](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Rules-(For-CK3)) and [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Guidelines-(For-CK3)), they can help you avoid problems and give important information about different aspects.
+Before starting any work, I would recommend you reading [These Rules](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Rules-(For-CK3)) and [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Guidelines-(For-CK3)), they can help you avoid problems and learn important information about different aspects.
+
 
 # Learning all the Aspects of GitHub
 If you're a developer who works on big features, you better know all GitHub's tools. I would recommend reading these guides:

@@ -3,13 +3,13 @@ Here we explain some advanced guidelines for editing text files for the coders.
 First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:Modding) for the subject you work on.
 
 # Tools:
-- You may use Notepad++ for scripting. In [these Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
+- You may use Notepad++ for scripting. In these [Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
 - Some useful tools like Visual Studio are mentioned in the [Modding](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines).
 
 # Scripting Guidelines:
 - 
-- We recommend following [this Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.
-- When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
+- We recommend following this [Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.
+- When you create some new script like an event, decision, etc., try to leave a comment so other developers can know the context.
 - If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines.
 <details>
 <summary>Example</summary>

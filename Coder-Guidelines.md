@@ -25,7 +25,7 @@ trait = greedy
 ```
 </details>
 
-- We recommend reading [the Debug Article](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) to find bugs easier. After you enable the Debug mode, errors will be reported in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\logs\error.log`
+- We recommend reading the [Debug Article](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) to find bugs easier. After you enable the Debug mode, errors will be reported in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\logs\error.log`
 
 # Culture Names/Dynasties guidelines:
 - If your culture uses lore names **TRY TO** separate them from others like this:

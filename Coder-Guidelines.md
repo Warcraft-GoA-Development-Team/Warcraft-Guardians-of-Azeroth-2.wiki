@@ -7,7 +7,8 @@ First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:M
 - Some useful tools like Visual Studio are mentioned in the [Modding](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines).
 
 # Scripting Guidelines:
-- We **RECOMMEND TO** follow [this Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.
+- 
+- We recommend following [this Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.
 - When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
 - If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines.
 <details>
@@ -24,7 +25,7 @@ trait = greedy
 ```
 </details>
 
-- We **RECOMMEND TO** read [the Debug Article](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) to find bugs easier. After you enable the Debug mode, errors will be reported in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\logs\error.log`
+- We recommend reading [the Debug Article](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) to find bugs easier. After you enable the Debug mode, errors will be reported in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\logs\error.log`
 
 # Culture Names/Dynasties guidelines:
 - If your culture uses lore names **TRY TO** separate them from others like this:
@@ -70,4 +71,4 @@ female_names = {
 </details>
 
 # Event Guidelines:
-- **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.
+- Try to name [Event Namespaces](https://ck3.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For example, the namespace of `wc_third_war_events.txt` is `WCTHW`.

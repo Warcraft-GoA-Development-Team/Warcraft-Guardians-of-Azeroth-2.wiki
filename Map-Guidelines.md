@@ -1,0 +1,9 @@
+Here we share guidelines and info sources for the map modding.
+
+# Guidelines
+1. Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!
+2. [Map Modding](https://ck3.paradoxwikis.com/Map_modding), explains how to tweak pretty much every part of the map, but if you have questions, feel free to ask the team.
+
+# Tools
+- [GIMP](https://www.gimp.org/), a free image editor that allows you to edit pretty much every file format.
+- Photoshop, if you have it and got used to it, it works too. To edit `.dds` file you will need this [NVIDIA Plug-in](https://developer.nvidia.com/nvidia-texture-tools-exporter)

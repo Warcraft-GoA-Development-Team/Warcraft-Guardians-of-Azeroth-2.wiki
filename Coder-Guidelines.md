@@ -7,7 +7,7 @@ First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:M
 - Some useful tools like Visual Studio are mentioned in the [Modding](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines).
 
 # Scripting Guidelines:
-- 
+- [Tips & Guidelines of Wiki](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines), a set of tips written on the wiki.
 - We recommend following this [Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.
 - When you create some new script like an event, decision, etc., try to leave a comment so other developers can know the context.
 - If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines.

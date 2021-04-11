@@ -80,8 +80,7 @@ Before starting work, I would recommend you to read the guidelines for your fiel
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
 
 ## Cartographer
-- Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!
-- [Map Modding](https://ck3.paradoxwikis.com/Map_modding), explains how to tweak pretty much every part of the map, but if you have questions, feel free to ask the team.
+- [Map Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Map-Guidelines), a compilation of guides and tools for the map modding.
 
 ## Character Designer
 - [How To Assign DNAs (Portraits) To Characters](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-To-Assign-DNAs-(Portraits)-To-Characters), a full guide about creating DNAs for our characters.

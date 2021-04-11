@@ -2,11 +2,14 @@ Here we explain some advanced guidelines for editing text files for the coders.
 
 First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:Modding) for the subject you work on.
 
+# Tools:
+- You may use Notepad++ for scripting. In [these Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
+- Some useful tools like Visual Studio are mentioned in the [Modding](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines).
+
 # Scripting Guidelines:
-1. We **RECOMMEND TO** use Notepad++ for scripting. In [these Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
-2. We **RECOMMEND TO** follow [this Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.
-3. When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
-4. If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines.
+- We **RECOMMEND TO** follow [this Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.
+- When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
+- If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines.
 <details>
 <summary>Example</summary>
 
@@ -21,10 +24,10 @@ trait = greedy
 ```
 </details>
 
-4. We **RECOMMEND TO** read [the Debug Article](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) to find bugs easier. After you enable the Debug mode, errors will be reported in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\logs\error.log`
+- We **RECOMMEND TO** read [the Debug Article](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) to find bugs easier. After you enable the Debug mode, errors will be reported in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\logs\error.log`
 
 # Culture Names/Dynasties guidelines:
-1. If your culture uses lore names **TRY TO** separate them from others like this:
+- If your culture uses lore names **TRY TO** separate them from others like this:
 <details>
 <summary>Example</summary>
 
@@ -67,4 +70,4 @@ female_names = {
 </details>
 
 # Event Guidelines:
-1. **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.
+- **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.

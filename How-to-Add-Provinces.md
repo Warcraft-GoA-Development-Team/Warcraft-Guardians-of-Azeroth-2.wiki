@@ -35,8 +35,8 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 </details>
 
 - Copy the colour you just added to `provinceDef.xls`. You can add this at the end or in between of other provinces in case you add a province to an existing region.
-  1) Make sure you copy colours in RGB 0-255 format.
-  2) Try to keep the original provinces. Don't remove them completely from the map. It may cause conflicts and errors in the future.
+  - Make sure you copy colours in RGB 0-255 format.
+  - Try to keep the original provinces. Don't remove them completely from the map. It may cause conflicts and errors in the future.
 
 <details>
 <summary>Images</summary>
@@ -46,13 +46,13 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
 </details>
 
 - After copying, set province ID (the B column), lieges, culture, religion, etc. _**DO NOT**_ use the same name for titles of the same rank (barony and barony, county and county).
-  1) For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
-  2) Don't forget that you can run the tool and open the game to see intermediate results. It may be needed.
-  3) Each county should have 3-4 baronies. If it's a highly-developed province, it may have 4-5 baronies.
-  4) Name baronies short, using 1 or 2 words. Avoid names like Forest of Shadows. Words in the name must start with a capital letter.
-  5) If the province is tribal (U is capital holding), it must have only one tribe.
-  6) If the province isn't tribal, it shouldn't have 3 castles or cities. There should be diversity.
-  7) Don't rename the existing counties. If you want another name for them, you can override their names in `Warcraft-Guardians-of-Azeroth-2\localization\replace\english\wc_title_replacements_l_english.yml`.
+  - For names, you may take a look at [This Site](https://www.fantasynamegenerators.com/world-of-warcraft.php). I use character names for provinces, yes.
+  - Don't forget that you can run the tool and open the game to see intermediate results. It may be needed.
+  - Each county should have 3-4 baronies. If it's a highly-developed province, it may have 4-5 baronies.
+  - Name baronies short, using 1 or 2 words. Avoid names like Forest of Shadows. Words in the name must start with a capital letter.
+  - If the province is tribal (U is capital holding), it must have only one tribe.
+  - If the province isn't tribal, it shouldn't have 3 castles or cities. There should be diversity.
+  - Don't rename the existing counties. If you want another name for them, you can override their names in `Warcraft-Guardians-of-Azeroth-2\localization\replace\english\wc_title_replacements_l_english.yml`.
 
 <details>
 <summary>Images</summary>

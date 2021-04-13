@@ -53,6 +53,7 @@ Also, you should enable [_**Debug Mode**_](https://ck3.paradoxwikis.com/Console_
   - If the province is tribal (U is capital holding), it must have only one tribe.
   - If the province isn't tribal, it shouldn't have 3 castles or cities. There should be diversity.
   - Don't rename the existing counties. If you want another name for them, you can override their names in `Warcraft-Guardians-of-Azeroth-2\localization\replace\english\wc_title_replacements_l_english.yml`.
+  - To find our what ID is free to use, open `map_data\definition.csv`, scroll to the bottom you will find the last used ID so higher numbers are free to use.
 
 <details>
 <summary>Images</summary>

@@ -82,7 +82,7 @@ _**Trouble:**_
 Province names disappeared from `definition.csv`.
 
 _**Solution:**_
-Most likely you have some colours undefined. Check `Documents\Paradox Interactive\Crusader Kings III\logs\error.log`. Look for `Undefined colors:`message.
+Most likely you have some colours undefined. Check `Documents\Paradox Interactive\Crusader Kings III\logs\error.log`. Look for `Undefined colors:` message.
 
 _**Trouble:**_
 The game crashes.

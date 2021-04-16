@@ -1,7 +1,7 @@
 Here we share guidelines and info sources for the map modding.
 
 # File Formats
-- `colormap.dds`: no compression, RGB8, generate mipmaps
+- `colormap.dds`: no compression, RGB8 format, generate mipmaps
 
 # Guidelines
 1. Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!

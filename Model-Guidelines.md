@@ -16,3 +16,7 @@ Shows how to stick the model to the character and make it work in-game.
 
 ### [WoW.Export](https://wow.tools/export/)
 We don't mind using WoW assets if they fit CK3 style, so you may need it to export WoW assets. Here is [Youtube Tutorial](https://www.youtube.com/watch?v=ybcq2C93i2k).
+
+
+# Tips
+- `Warcraft-Guardians-of-Azeroth-2\gfx\models\portraits` is a folder with all model meshes and textures.

@@ -78,7 +78,7 @@ Before starting work, I would recommend you to read the guidelines for your fiel
 ## 2D Artist
 - Your guidelines depend a lot on what task you do, so feel free to ask the team what and how they want.
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
-- (Game Icons)[https://game-icons.net/], a site with free game icons of any kind! Very useful!
+- [Game Icons](https://game-icons.net/), a site with free game icons of any kind! Very useful!
 
 ## Cartographer
 - [Map Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Map-Guidelines), a compilation of guides and tools for the map modding.

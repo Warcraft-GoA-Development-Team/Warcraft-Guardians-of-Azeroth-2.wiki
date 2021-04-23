@@ -76,9 +76,7 @@ Before starting work, I would recommend you to read the guidelines for your fiel
 - [Model Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines), a bunch of sources on how to make the models for Paradox games. If something isn't clear, feel free to ask the team!
 
 ## 2D Artist
-- Your guidelines depend a lot on what task you do, so feel free to ask the team what and how they want.
-- [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
-- [Game Icons](https://game-icons.net/), a site with free game icons of any kind! Very useful!
+- [2D Artist Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/2D-Artist-Guidelines), a collection of sources, tips, and styles for 2D Artists.
 
 ## Cartographer
 - [Map Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Map-Guidelines), a compilation of guides and tools for the map modding.

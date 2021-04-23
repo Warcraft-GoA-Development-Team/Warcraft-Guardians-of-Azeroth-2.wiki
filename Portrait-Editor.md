@@ -7,7 +7,7 @@ Portrait Editor available in [Debug Mode](https://ck3.paradoxwikis.com/Console_c
 
 </details>
 
-From _**Ethnicity**_ you can select a wanted ethnicity and hit _**Randomize DNA**_.
+From _**Ethnicity**_ you can select a wanted ethnicity and hit _**Randomize DNA**_. It also resets colors used for clothes, headgears, etc.
 
 From _**Gene**_ you can alter the genes of the character. Need to say that hairstyles, clothes, headgear, etc. are also genes and can be found there too.
 <details>

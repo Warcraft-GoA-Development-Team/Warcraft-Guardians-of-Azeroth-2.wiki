@@ -18,7 +18,14 @@ In [GIMP](https://www.gimp.org/) choose _**Colours > Levels...**_
 
 </details>
 
-Click _**Auto Input**_, set _**White Output**_ to 125.
+Click _**Auto Input Levels**_, set _**White Output**_ to 125.
+
+<details>
+<summary>Images</summary>
+
+![](https://cdn.discordapp.com/attachments/751109648869752954/835220193172258876/unknown.png)
+
+</details>
 
 Open _**Filters > Blur > Gaussian Blur**_, set _**Size**_ to 25.
 

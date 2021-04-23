@@ -9,7 +9,7 @@ First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:M
 # Documentations:
 If you don't have permission, ping _**Zumbak#9042**_ on Discord.
 - [Class Ideas](https://docs.google.com/spreadsheets/d/1UcOVcs75KqBunSbeWrWMTXVXHhDHXvWAFeXfpnRtV9w/edit?usp=sharing), a list of class perk ideas.
-- [Balance Spreadsheet], a spreadsheet we use for balancing calculations. Feel free to open new lists.
+- [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/18zS-FAte6nsejx7rpzSmVuioRXps3iWSvSkx_xRJSWI/edit?usp=sharing), a spreadsheet we use for balancing calculations. Feel free to open new lists.
 
 # Scripting Guidelines:
 - [Tips & Guidelines of Wiki](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines), a set of tips written on the wiki.

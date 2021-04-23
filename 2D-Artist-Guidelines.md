@@ -20,5 +20,5 @@ In [GIMP](https://www.gimp.org/) choose _**Colours > Levels...**_
 
 Click _**Auto Input**_, set _**White Output**_ to 125.
 
-Open _**Filters > Blur > Gaussian Blur**_, set _**Size**_ to 15.
+Open _**Filters > Blur > Gaussian Blur**_, set _**Size**_ to 25.
 

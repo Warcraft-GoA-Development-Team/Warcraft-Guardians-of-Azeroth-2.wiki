@@ -4,6 +4,7 @@ A collection of different sources and guides that can help you.
 - [Discord, Substance Painter Export Settings for the Various CK3 Shaders](https://discord.com/channels/735413460439007241/735413460766163113/750430733331333292)
 - [Discord, Shader Pack for Maya](https://discord.com/channels/735413460439007241/735413460766163113/797828458037379082)
 - [WoW.Export](https://wow.tools/export/), we don't mind using WoW assets if they fit CK3 style, so you may need it to export WoW assets. Here is [Youtube Tutorial](https://www.youtube.com/watch?v=ybcq2C93i2k).
+- [Portrait Editor](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Portrait-Editor-Guidelines), a great tool to test and check in-game models.
 
 # Guidelines
 - [CK3 Wiki, 3d Models](https://ck3.paradoxwikis.com/3D_models), explains how CK3 handles models and link possible tools.

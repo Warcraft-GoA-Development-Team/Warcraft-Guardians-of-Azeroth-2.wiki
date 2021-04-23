@@ -6,6 +6,11 @@ First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:M
 - You may use Notepad++ for scripting. In these [Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
 - Some useful tools like Visual Studio are mentioned in the [Modding](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines).
 
+# Documentations:
+If you don't have permission, ping _**Zumbak#9042**_ on Discord.
+- [Class Ideas](https://docs.google.com/spreadsheets/d/1UcOVcs75KqBunSbeWrWMTXVXHhDHXvWAFeXfpnRtV9w/edit?usp=sharing), a list of class perk ideas.
+- [Balance Spreadsheet], a spreadsheet we use for balancing calculations. Feel free to open new lists.
+
 # Scripting Guidelines:
 - [Tips & Guidelines of Wiki](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines), a set of tips written on the wiki.
 - We recommend following this [Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Code-Style) so it's easier to read our code.

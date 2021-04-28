@@ -7,9 +7,11 @@ Here we share guidelines and info sources for the map modding.
 - In `heighmap.png`, the water level starts on 14 RGB.
 
 # Guidelines
-1. Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!
-2. [Map Modding](https://ck3.paradoxwikis.com/Map_modding), explains how to tweak pretty much every part of the map, but if you have questions, feel free to ask the team.
-3. Using the [Debug Mode](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) and clicking _**Reload Textures**_ in the console, you can reload files like `colormap.dds`.
+- Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!
+- [Map Modding](https://ck3.paradoxwikis.com/Map_modding), explains how to tweak pretty much every part of the map, but if you have questions, feel free to ask the team.
+- Using the [Debug Mode](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) and clicking _**Reload Textures**_ in the console, you can reload files like `colormap.dds`.
+- `colormap.dds` allows to color textures to make regions with unique colors like red deserts of Durotar or Badlands.
+
 
 # Tools
 - [GIMP](https://www.gimp.org/), a free image editor that allows you to edit pretty much every file format.

@@ -15,3 +15,6 @@ Here we share guidelines and info sources for the map modding.
 - [GIMP](https://www.gimp.org/), a free image editor that allows you to edit pretty much every file format.
 - Photoshop, if you have it and got used to it, it works too. To edit `.dds` file you will need this [NVIDIA Plug-in](https://developer.nvidia.com/nvidia-texture-tools-exporter)
 - [Interactive WoW Map](https://wow.tools/maps), a tool that allows you to look at Azeroth from above.
+
+# Auto Nudge Settings
+- AvoidDistance.Combat 5

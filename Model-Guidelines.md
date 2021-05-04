@@ -14,3 +14,4 @@ A collection of different sources and guides that can help you.
 
 # Tips
 - `Warcraft-Guardians-of-Azeroth-2\gfx\models\portraits` is a folder with all model meshes and textures.
+- Decals are saved with DXT5 compression and mipmaps.

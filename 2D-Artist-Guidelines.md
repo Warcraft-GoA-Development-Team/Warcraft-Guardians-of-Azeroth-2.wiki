@@ -29,3 +29,14 @@ Click _**Auto Input Levels**_, set _**White Output**_ to 125.
 
 Open _**Filters > Blur > Gaussian Blur**_, set _**Size**_ to 25.
 
+### Innovation Icon
+In [GIMP](https://www.gimp.org/) choose _**Filters > Artistic > Oilify**_.
+
+Use Default resettings except for _**Mask Radius**_ set to 2.
+
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/5kRcpd5/image.png)
+
+</details>

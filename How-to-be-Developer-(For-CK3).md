@@ -1,4 +1,4 @@
-On this page, I'll try to explain how to make changes in the mod files, share them with others and avoid problems.
+On this page, I'll try to explain how to make changes, share them with others and avoid problems.
 
 First, to understand how GitHub works, I would recommend reading [This](https://guides.github.com/introduction/flow/).
 

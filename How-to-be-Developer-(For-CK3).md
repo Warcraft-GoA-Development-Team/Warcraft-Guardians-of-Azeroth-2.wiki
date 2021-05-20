@@ -62,7 +62,7 @@ Once you feel like your branch is done, find it in the [Branch List](https://git
 
 </details>
 
-Ping _**CK3 Tester**_ in the `ck3-testing` channel of our Discord.
+Ping _**CK3 Tester**_ in the `ck3-testing` channel of our Discord to notify the testers we have a new PR to test.
 
 # Guidelines
 Before starting work, I would recommend you to read the guidelines for your field. It has the information you will need.

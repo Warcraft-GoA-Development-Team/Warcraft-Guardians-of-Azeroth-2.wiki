@@ -1,6 +1,6 @@
 Here we explain our guidelines about tweaking the localization.
 
-First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Localization) for the subject you work on.
+First, I advise you to visit the [Localization](https://ck3.paradoxwikis.com/Localization) on CK3 wiki. It explains how localization files work.
 
 # Localization Guidelines:
 1. **TRY TO** add new localization at the end of the file.

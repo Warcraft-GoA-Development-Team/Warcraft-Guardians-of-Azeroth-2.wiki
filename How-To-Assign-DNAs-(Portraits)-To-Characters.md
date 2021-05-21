@@ -60,7 +60,7 @@ On this page, we will explain how to copy DNAs from the Ruler Designer and move 
 11) Since 1.3.0, to assign hairs (or beards), you have to do a little scripting (to make it easier and cleaner, you may use [Advanced Tools Like Notepad++](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines#tools). Visit `Warcraft-Guardians-of-Azeroth-2\common\scripted_triggers\wc_his_character_triggers.txt` and create a new trigger there with this format:
 
 <details>
-<summary>Character ID</summary>
+<summary>Format</summary>
 
 ```
 is_<Character Name in Lower Case>_trigger = {
@@ -72,6 +72,19 @@ is_<Character Name in Lower Case>_trigger = {
 </details>
 
 12) In the same file, put your new trigger in `is_any_historical_character_trigger`, inside the `OR` block.
-13)
+13) Visit these files in `Warcraft-Guardians-of-Azeroth-2\gfx\portraits\portrait_modifiers`: `00_beards_scripted_characters.txt` and `00_hairstyles_scripted_characters.txt`.
+14) Inside these files, find the beard/hairstyle section you want. Inside `weight`, put a modifier in this format where `<Your Character Trigger>` is the name of the trigger you created early.:
 
-12) Done! Open the game to see if the character looks right.
+<details>
+<summary>Format</summary>
+
+```
+modifier = {
+	add = 200
+	<Your Character Trigger> = yes
+}
+```
+
+</details>
+
+15) Done! Open the game to see if the character looks right.

@@ -48,5 +48,30 @@ On this page, we will explain how to copy DNAs from the Ruler Designer and move 
 </details>
 
 9) `<Character_name_here>_dna` is the name of your DNA data, we will use it soon. Open `mod\Warcraft-Guardians-of-Azeroth-2\history\characters`. That's where all the characters are listed. Search for your character name in these files either using Windows search or [Total Commander](https://www.ghisler.com/download.htm).
-10) Find the block of your character and put `dna = <Character_name_here>_dna` inside.
-11) Done! Open the game to see if the character looks right.
+10) Find the block of your character and put `dna = <Character_name_here>_dna` inside. Remember the character ID. You will need it later.
+
+<details>
+<summary>Character ID</summary>
+
+![](https://i.ibb.co/bXJG2ZX/image.png)
+
+</details>
+
+11) Since 1.3.0, to assign hairs (or beards), you have to do a little scripting (to make it easier and cleaner, you may use [Advanced Tools Like Notepad++](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines#tools). Visit `Warcraft-Guardians-of-Azeroth-2\common\scripted_triggers\wc_his_character_triggers.txt` and create a new trigger there with this format:
+
+<details>
+<summary>Character ID</summary>
+
+```
+is_<Character Name in Lower Case>_trigger = {
+	exists = character:<Character ID>
+	this = character:<Character ID>
+}
+```
+
+</details>
+
+12) In the same file, put your new trigger in `is_any_historical_character_trigger`, inside the `OR` block.
+13)
+
+12) Done! Open the game to see if the character looks right.

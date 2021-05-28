@@ -12,7 +12,7 @@ If you work on new features or want to know more, you better read [This](https:/
 If you're familiar with another git client, we don't mind if you use yours instead.
 
 # Picking Tasks
-We sort all our tasks as the [Issues](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/issues). You can use labels to find and sort tasks in your fields (labels of different fields are mentioned below in the [Guidelines Section](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#guidelines))
+We sort all our tasks as the [Issues](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/issues). You can use labels to find and sort tasks in your fields. Here you can read the [Label Meanings](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/labels).
 
 <details>
 <summary>Images</summary>
@@ -69,7 +69,6 @@ Before starting work, I would recommend you to read the guidelines for your fiel
 - [Github and General Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Github-and-General-Guidelines), guidelines explaining how to search files and commit to GitHub.
 
 ## Coder
-- Your Tasks are labeled
 - [Coder Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines), your main guidelines.
 - [How to Add Provinces](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-Add-Provinces), if you don't mind drawing (you don't need art skills) new provinces.
 

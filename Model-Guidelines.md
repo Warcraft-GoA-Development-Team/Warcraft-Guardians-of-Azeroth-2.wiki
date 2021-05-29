@@ -12,6 +12,7 @@ A collection of different sources and guides that can help you.
 - [Youtube, From Blender to Crusader Kings III : complete process tutorial](https://www.youtube.com/watch?v=ZqXxbS0cRsM&list=PLbyLM76Mffqxfo5dnTf8ZHjBbogKpTh7e), shows how to stick the model to the character and make it work in-game. Using Blender.
 
 
-# Tips
+# Small Tips
 - `Warcraft-Guardians-of-Azeroth-2\gfx\models\portraits` is a folder with all model meshes and textures.
 - Decals are saved with DXT5 compression and mipmaps.
+- Don't go over 5000 polygons.

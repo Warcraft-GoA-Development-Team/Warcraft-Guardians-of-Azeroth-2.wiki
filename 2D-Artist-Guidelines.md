@@ -6,6 +6,14 @@ A collection of sources, tips, and styles for 2D Artists.
 # Guidelines
 - Your guidelines depend a lot on what task you do, so feel free to ask the team what and how they want.
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
+- To make sure your CoA is visible, try to fit it in this mask.
+
+<details>
+<summary>Mask</summary>
+
+![](https://i.ibb.co/JkrBsVP/image.png)
+
+</details>
 
 # Styles:
 ### Lifestyle Tree Background

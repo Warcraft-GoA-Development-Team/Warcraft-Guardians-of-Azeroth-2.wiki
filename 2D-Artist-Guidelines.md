@@ -11,7 +11,7 @@ A collection of sources, tips, and styles for 2D Artists.
 <details>
 <summary>Mask</summary>
 
-![](https://i.ibb.co/JkrBsVP/image.png)
+![](https://i.ibb.co/r3twgpB/image.png)
 
 </details>
 

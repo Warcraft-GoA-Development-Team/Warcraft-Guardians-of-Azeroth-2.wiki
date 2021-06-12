@@ -15,4 +15,7 @@ A collection of different sources and guides that can help you.
 # Small Tips
 - `Warcraft-Guardians-of-Azeroth-2\gfx\models\portraits` is a folder with all model meshes and textures.
 - Decals are saved with DXT5 compression and mipmaps.
-- Don't go over 5000 polygons for clothes. 2500 polygons for headgears.
+- Don't go over...
+  - 5000 polygons for clothes.
+  - 2500 polygons for headgears.
+  - 1500 polygons for on-map models.

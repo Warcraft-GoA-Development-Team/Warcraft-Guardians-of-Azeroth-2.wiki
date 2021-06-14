@@ -2,7 +2,7 @@ Here we explain our guidelines about tweaking the localization.
 
 First, I advise you to visit the [Localization](https://ck3.paradoxwikis.com/Localization) on CK3 wiki. It explains how localization files work.
 
-# Localization Guidelines:
+# Guidelines:
 1. **TRY TO** add new localization at the end of the file.
 2. **TRY TO** to write the localization of decision names, modifier names, event titles, trait names etc. while following these rules:
    - Capitalize nouns, verbs and adjectives. Example: `Use Poisonous Gas`, `Conjured Food for Poor`.
@@ -14,3 +14,6 @@ First, I advise you to visit the [Localization](https://ck3.paradoxwikis.com/Loc
 3. Don't change `localization\english\wc_custom_titles_l_english.yml`. It's a generated file. If you want to override localization from it, add it into `localization\replace\english\wc_title_replacements_l_english.yml`. If you work on other language translation, you don't need to copy the `wc_title_replacements` file because you may just copy the `wc_custom_titles` file.
 4. Don't move the existing localization lines.
 5. If you change the line, increment its index, the number after `:`. It's done to keep all different languages up to date. If the English line has a bigger index than the German line, it means the German line needs to be updated.
+
+# Tips
+- The event window fits 700 characters. It's possible to add bigger text but in this case, they will become scrollable.

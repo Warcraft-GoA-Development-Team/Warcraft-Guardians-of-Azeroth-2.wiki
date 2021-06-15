@@ -6,13 +6,22 @@ A collection of sources, tips, and styles for 2D Artists.
 # CoA Guidelines
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
 - To make sure your CoA is visible, try to fit it in this mask.
+<details>
+<summary>Mask</summary>
+
+![](https://i.ibb.co/r3twgpB/image.png)
+</details>
+
 - Every CoA has 3 colors: blue, cyan, and magenta defined in HSV format, **NOT RGB**. You're free to change V, the value, it will allow you to create shadows and light.
   - Blue, 240H, 100S, 50V, the 1st color.
   - Cyan, 150H, 100S, 100V, the 2nd color.
   - Magenta 330H, 100S, 100V, the 3rd color.
 - To make a title CoA work in-game you should add this template in `common\coat_of_arms\coat_of_arms\00_wc_landed_titles.txt`:
+<details>
+<summary>Template</summary>
+
 ```
-k_gnomeregan = { #Title name from common\landed_titles\01_landed_titles.txt
+k_gnomeregan = { #Put title name from common\landed_titles\01_landed_titles.txt
 	pattern = "pattern_solid.dds" #Plain background
 	color1 = rgb { 80 60 125 } #Background color
 	colored_emblem = {
@@ -23,12 +32,23 @@ k_gnomeregan = { #Title name from common\landed_titles\01_landed_titles.txt
 	}
 }
 ```
-
+</details>
+- To make a dynasty CoA work in-game you should add this template in `common\coat_of_arms\coat_of_arms\wc_dynasties.txt`:
 <details>
-<summary>Mask</summary>
+<summary>Template</summary>
 
-![](https://i.ibb.co/r3twgpB/image.png)
-
+```
+10000 = { # Put dynasty ID from common\dynasties
+	pattern = "pattern_solid.dds" #Plain background
+	color1 = rgb { 80 60 125 } #Background color
+	colored_emblem = {
+		texture = "ce_gnome_eagle.dds" #Name of image file
+		color1 = rgb { 210 155 115 } #"Blue" color
+		color2 = rgb { 0 255 144 } #"Cyan" color
+		color3 = rgb { 120 80 110 } #"Magenta" color
+	}
+}
+```
 </details>
 
 # Save Formats:

@@ -33,6 +33,7 @@ k_gnomeregan = { #Put title name from common\landed_titles\01_landed_titles.txt
 }
 ```
 </details>
+
 - To make a dynasty CoA work in-game you should add this template in `common\coat_of_arms\coat_of_arms\wc_dynasties.txt`:
 <details>
 <summary>Template</summary>

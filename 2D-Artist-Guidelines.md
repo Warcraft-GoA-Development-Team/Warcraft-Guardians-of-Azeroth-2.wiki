@@ -6,7 +6,7 @@ A collection of sources, tips, and styles for 2D Artists.
 # CoA Guidelines
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
 - To make sure your CoA is visible, try to fit it in this mask.
-- Every CoA has 3 colors: blue, cyan, and magenta defined in HSV format. You're free to change V, the value, it will allow you to create shadows and light.
+- Every CoA has 3 colors: blue, cyan, and magenta defined in HSV format, **NOT RGB**. You're free to change V, the value, it will allow you to create shadows and light.
   - Blue, 240H, 100S, 50V, the 1st color.
   - Cyan, 150H, 100S, 100V, the 2nd color.
   - Magenta 330H, 100S, 100V, the 3rd color.

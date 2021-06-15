@@ -10,6 +10,19 @@ A collection of sources, tips, and styles for 2D Artists.
   - Blue, 240H, 100S, 50V, the 1st color.
   - Cyan, 150H, 100S, 100V, the 2nd color.
   - Magenta 330H, 100S, 100V, the 3rd color.
+- To make a title CoA work in-game you should add this template in `common\coat_of_arms\coat_of_arms\00_wc_landed_titles.txt`:
+```
+k_gnomeregan = { #Title name from common\landed_titles\01_landed_titles.txt
+	pattern = "pattern_solid.dds" #Plain background
+	color1 = rgb { 80 60 125 } #Background color
+	colored_emblem = {
+		texture = "ce_gnomeregan.dds" #Name of image file
+		color1 = rgb { 210 155 115 } #"Blue" color
+		color2 = rgb { 75 55 65 } #"Cyan" color
+		color3 = rgb { 120 80 110 } #"Magenta" color
+	}
+}
+```
 
 <details>
 <summary>Mask</summary>

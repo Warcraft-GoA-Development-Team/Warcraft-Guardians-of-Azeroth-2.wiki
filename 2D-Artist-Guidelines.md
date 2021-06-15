@@ -16,7 +16,7 @@ A collection of sources, tips, and styles for 2D Artists.
 </details>
 
 # Save Formats:
-- `.dds`: `DXT5` Compression, with mipmaps
+- `.dds`: `DXT5` compression, with mipmaps
 
 # Styles:
 ### Lifestyle Tree Background

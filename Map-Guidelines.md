@@ -5,6 +5,7 @@ Here we share guidelines and info sources for the map modding.
 
 # Tips
 - In `heighmap.png`, the water level starts on 14 RGB.
+- To see `special_building` locators, you have to start the game normally and then open `map_editor` via the console command.
 
 # Guidelines
 - Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!

@@ -8,7 +8,7 @@ A collection of different sources and guides that can help you.
 
 # Guidelines
 - [CK3 Wiki, 3d Models](https://ck3.paradoxwikis.com/3D_models), explains how CK3 handles models, link possible tools, and _**EXPORTERS**_, this is important.
-- [The Great Big Guide to EVERYTHING Paradox Graphics](https://docs.google.com/document/d/17knnrF_RzaVFo_s66360m7rCypSH6yMTymA8B0jpTog/edit), a very detailed guide, but it's made for HoI4 and Stellaris, but share many concepts with CK3. Using Blender.
+- [The Great Big Guide to EVERYTHING Paradox Graphics](https://docs.google.com/document/d/17knnrF_RzaVFo_s66360m7rCypSH6yMTymA8B0jpTog/edit), a very detailed guide, but it's made for HoI4 and Stellaris, but share many concepts with CK3. It will explain how you `properties` textures work. Using Blender.
 - [Youtube, From Blender to Crusader Kings III : complete process tutorial](https://www.youtube.com/watch?v=ZqXxbS0cRsM&list=PLbyLM76Mffqxfo5dnTf8ZHjBbogKpTh7e), shows how to stick the model to the character and make it work in-game. Using Blender.
 
 

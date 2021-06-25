@@ -5,7 +5,7 @@ First, to understand how GitHub works, I would recommend reading [This](https://
 # What we need from developers?
 - Be active in the dev chats so we can give feedback and help you!
 - [Pick Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) so we're always busy and progressing!
-- [Create Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) for yourself and others. If you have a vision of the mod, it's very nice and welcome!
+- [Create Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) for yourself and others. If you have a vision of the mod, it's very welcome!
 
 # GitHub Desktop
 GitHub Desktop is the easiest program to do it. It has a nice user-friendly interface but lacks some pro-features like conflicting resolving. The desktop is a good choice if you add/fix texts or do small changes. Just don't forget to click **Pull origin** and **Push origin** when you can. How to install it and download the mod is explained [Here](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Getting-Early-Version) (if you have already done it, ignore).

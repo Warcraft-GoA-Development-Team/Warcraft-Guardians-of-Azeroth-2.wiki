@@ -1,4 +1,11 @@
-Hello! This article will attempt to explain how one can test and review upcoming features, bug fixes, etc. Don't forget that Keepers do not only find bugs, but they also give feedback. Feel free to share everything with us!
+Hello! This article will attempt to explain how one can test and review upcoming features, bug fixes, etc.
+
+# What we need from testers?
+- Your job is to find PRs to review in [This List](https://github.com/pulls/review-requested), read the changelog, test the changes in-game and write your feedback. Every aspect is explained on this page.
+- Review at least one PR per week! If you are not active for two weeks, we exclude you!** This is necessary for us to keep pace and not stagnate.
+- If you're an active tester, we will promote you to Senior Keeper.** The senior keepers get a percent of Patreon donations.
+- Try to review PRs with the highest priority.
+
 # Cloning the Repository to your Computer
 First, you need to make sure you have the GitHub current version of the mod on your computer. You can learn how you can get it in [This Manual](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Getting-Early-Version). Remember the details on how to switch branches and view pull requests (PRs), it's very important for Keepers to know how to use these functions.
 
@@ -103,13 +110,5 @@ If your goal is to proofread localization, you can filter files. Being on the _*
 ![](https://i.ibb.co/wyQf5ty/image.png)
 
 </details>
-
-# End Words and Rules
-Finalizing the said, your job is to find PRs to review in [This List](https://github.com/pulls/review-requested), read the changelog, test the changes in-game and write your feedback.
-
-**There are a few rules/guidelines we follow:**
-1) **Review at least one PR per week! If you are not active for two weeks, we exclude you!** This is necessary for us to keep pace and not stagnate.
-2) **If you're an active tester, we will promote you to Senior Keeper.** The senior keepers co-exist together with the developers in the development chat and get a percent of Patreon donations.
-3) **TRY TO** review PRs with the highest priority.
 
 That's all! If something isn't clear, Private Message Zumbak on our [Discord](https://discordapp.com/invite/GKTYkFr)! Good luck with testing!

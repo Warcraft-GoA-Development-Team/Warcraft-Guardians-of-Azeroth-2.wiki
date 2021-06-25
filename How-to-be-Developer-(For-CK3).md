@@ -2,12 +2,18 @@ On this page, I'll try to explain how to make changes, share them with others an
 
 First, to understand how GitHub works, I would recommend reading [This](https://guides.github.com/introduction/flow/).
 
+# What we need from developers?
+- Be active in the dev chats so we can give feedback and help you!
+- [Pick Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) for yourself and others so we're always busy and progressing!
+- [Create Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks). If you have a vision of the mod, it's very nice and welcome!
+
+
 # GitHub Desktop
 GitHub Desktop is the easiest program to do it. It has a nice user-friendly interface but lacks some pro-features like conflicting resolving. The desktop is a good choice if you add/fix texts or do small changes. Just don't forget to click **Pull origin** and **Push origin** when you can. How to install it and download the mod is explained [Here](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Getting-Early-Version) (if you have already done it, ignore).
 
 Read [These Basics](https://help.github.com/en/desktop/contributing-to-projects/making-changes-in-a-branch) to understand how to open and switch branches, commit. If you work on localization only this will be enough.
 
-If you work on new features or want to know more, you better read [This](https://help.github.com/en/desktop/contributing-to-projects). It explains how to work with different repositories, open pull requests and more.
+If you work on new features or want to know more, you better read [This](https://help.github.com/en/desktop/contributing-to-projects). It explains how to work with different repositories, open pull requests, and more.
 
 If you're familiar with another git client, we don't mind if you use yours instead.
 

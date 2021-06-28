@@ -14,6 +14,7 @@ A collection of different sources and guides that can help you.
 
 # Small Tips
 - `Warcraft-Guardians-of-Azeroth-2\gfx\models\portraits` is a folder with all model meshes and textures.
+  - Check `Warcraft-Guardians-of-Azeroth-2\.artist_resources\model bodies` if you need a model for designing clothes and headgears.
 - Decals are saved with DXT5 compression and mipmaps.
 - Don't go over...
   - 5000 polygons for clothes.

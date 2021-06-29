@@ -77,3 +77,6 @@ female_names = {
 
 # Event Guidelines:
 - Try to name [Event Namespaces](https://ck3.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For example, the namespace of `wc_third_war_events.txt` is `WCTHW`.
+
+# History Guidelines
+- Don't force governments in the history files (like `government = feudal_government`). It's bad! It makes you not able to use your own holdings. If you really want to change the government, change the holdings they own instead.

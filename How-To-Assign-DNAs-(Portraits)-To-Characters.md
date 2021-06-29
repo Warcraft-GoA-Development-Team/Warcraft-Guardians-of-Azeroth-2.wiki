@@ -1,5 +1,6 @@
 On this page, we will explain how to copy DNAs from the Ruler Designer and move them into the game files so the historical characters have pre-scripted look:
 1) Open the Ruler Designer and create the look of a historical character.
+  - in the [Debug mode](https://ck3.paradoxwikis.com/Console_commands#Debug_mode), you will see `SHOW UGROUPED` button with hidden genes,
 2) Once done, hit _**Copy DNA**_.
 
 <details>

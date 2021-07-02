@@ -2,8 +2,8 @@ Hello! This article will attempt to explain how one can test and review upcoming
 
 # What we need from testers?
 - Your job is to find pull requests to review, read the changelog, test the changes in-game and write your feedback. Every aspect is explained on this page.
-- Review at least one pull request per week! If you are not active for two weeks, we exclude you!** This is necessary for us to keep pace and not stagnate.
-- If you're an active tester, we will promote you to Senior Keeper.** The senior keepers get a percent of Patreon donations.
+- Review at least one pull request per week!
+- If you're an active tester, we will promote you to Senior Keeper. The senior keepers get a percent of Patreon donations.
 - Try to review PRs with the highest priority.
 
 # Cloning the Repository to your Computer

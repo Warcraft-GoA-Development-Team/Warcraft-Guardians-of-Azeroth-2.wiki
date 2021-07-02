@@ -5,11 +5,11 @@ A collection of sources, tips, and styles for 2D Artists.
 
 # CoA Guidelines
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
-- To make sure your CoA is visible, try to fit (so it touches the black borders) it in this mask. The red dot represents the center.
+- To make sure your CoA is visible, try to fit (so it touches the black borders) it in this mask. At the same time, it should be centered around the image center.
 <details>
 <summary>Mask</summary>
 
-![](https://i.ibb.co/cKB4FvM/image.png)
+![](https://i.ibb.co/4jjsQQz/coa-mask.png)
 </details>
 
 - Every CoA has 3 colors: blue, cyan, and magenta defined in HSV format, **NOT RGB**. You're free to change V, the value, it will allow you to create shadows and light.

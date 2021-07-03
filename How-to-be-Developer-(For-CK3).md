@@ -12,8 +12,6 @@ GitHub Desktop is the easiest program to do it. It has a nice user-friendly inte
 
 Read [These Basics](https://help.github.com/en/desktop/contributing-to-projects/making-changes-in-a-branch) to understand how to open and switch branches, commit. If you work on localization only this will be enough.
 
-If you work on new features or want to know more, you better read [This](https://help.github.com/en/desktop/contributing-to-projects). It explains how to work with different repositories, open pull requests, and more.
-
 If you're familiar with another git client, we don't mind if you use yours instead.
 
 # Picking Tasks

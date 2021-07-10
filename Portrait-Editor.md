@@ -17,6 +17,8 @@ From _**Gene**_ you can alter the genes of the character. Need to say that hairs
 
 </details>
 
+After that, you have to select _**Sub group**_, a collection of possible variations.
+
 With selected `headgears` or any other accessory gene, you can edit _**Strenght**_ to scroll through possible variations.
 
 To see your changes in-game right after editing, hit _**Reload Textures**_ or _**Reload Assets**_ buttons on the right. _**Reload Assets**_ reloads `.asset` and `.mesh` files.

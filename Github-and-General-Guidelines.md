@@ -2,7 +2,7 @@ Hello! Here we explain our guidelines about creating PRs, committing to the repo
 
 # Github Guidelines
 1. Make your commit name and commit comment to be informative. Telling what you have added or changed.
-3. Write `GDC` in your commit comment if your commit contains:
+3. Write `GDC` (used by me to sort commits that shouldn't end in monthly contribution) in your commit comment if your commit contains:
    - Other's work
    - Auto-generated content
    - Find and replace

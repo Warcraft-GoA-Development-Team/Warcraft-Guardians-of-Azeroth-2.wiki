@@ -5,6 +5,7 @@ Hello! Here we explain our guidelines about creating PRs, committing to the repo
 3. Write `GDC` in your commit comment if your commit contains:
    - Other's work
    - Auto-generated content
+   - Find and replace
    - Huge (50 lines and more) line removing, moving, copying
 4. PLEASE read these [GitHub Text Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Text-Tricks-on-GitHub). They will help in communicating on GitHub.
 

@@ -1,3 +1,6 @@
+# Documentation:
+[GoA Portraits](https://docs.google.com/spreadsheets/d/1Cf0FGh_iNoyDsIwceDkL_Fr4B7_rOZKaa0QbzLNqmYQ/edit?usp=sharing), a spreadsheet of our historical characters, their DNAs, and information.
+
 On this page, we will explain how to copy DNAs from the Ruler Designer and move them into the game files so the historical characters have pre-scripted look:
 1) Open the Ruler Designer and create the look of a historical character.
    - In the [Debug mode](https://ck3.paradoxwikis.com/Console_commands#Debug_mode), you will see `SHOW UGROUPED` button with hidden genes.

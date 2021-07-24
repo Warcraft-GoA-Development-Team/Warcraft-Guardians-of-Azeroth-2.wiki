@@ -5,7 +5,7 @@ A collection of sources, tips, and styles for 2D Artists.
 
 # CoA Guidelines
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.
-- To make sure your CoA is visible, try to fit (so it touches the black borders) it in this mask. At the same time, it should be centered around the image center.
+- To make sure your CoA is visible, try to fit (so it touches the black borders and a few pixels beyond if you want) it in this mask. At the same time, it should be centered around the image center.
 <details>
 <summary>Mask</summary>
 

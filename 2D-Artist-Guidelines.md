@@ -52,7 +52,7 @@ k_gnomeregan = { #Put title name from common\landed_titles\01_landed_titles.txt
 ```
 </details>
 
-- You can force specific cultures or faiths to use specific colors (like green for Kul Tirans). First, declare new named colors in `common\named_colors\wc_colors.txt`. Go to `common\coat_of_arms\template_lists\color_lists.txt`. You will see 2 big blocks, `normal_colors` (colors used for backgrounds) and `metal_colors` (colors used for emblems).
+- You can force specific cultures or faiths to use specific colors (like green for Kul Tirans). First, declare new named colors in `common\named_colors\wc_colors.txt`. Go to `common\coat_of_arms\template_lists\color_lists.txt`. You will see 2 big blocks, `normal_colors` (colors used for backgrounds, usually dark ones) and `metal_colors` (colors used for emblems, usually bright ones).
 
 # Save Formats:
 - `.dds`: `DXT5` compression, with mipmaps

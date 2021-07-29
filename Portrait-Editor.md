@@ -23,4 +23,4 @@ With selected `headgears` or any other accessory gene, you can edit _**Strenght*
 
 
 # Reloading
-To see your changes in-game right after editing, hit _**Reload Textures**_ or _**Reload Assets**_ buttons on the right. _**Reload Assets**_ reloads `.asset` files. `.mesh` files reload on clicking 3D View.
+To see your changes in-game right after editing, hit _**Reload Textures**_ or _**Reload Assets**_ buttons on the right. _**Reload Assets**_ reloads `.asset` files. `.mesh` files reload on clicking _**3D View**_.

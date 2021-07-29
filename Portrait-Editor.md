@@ -22,3 +22,5 @@ After that, you have to select _**Sub group**_, a collection of possible variati
 With selected `headgears` or any other accessory gene, you can edit _**Strenght**_ to scroll through possible variations.
 
 To see your changes in-game right after editing, hit _**Reload Textures**_ or _**Reload Assets**_ buttons on the right. _**Reload Assets**_ reloads `.asset` and `.mesh` files.
+
+The Portrait Editor has functions to reload assets and textures. If you tweak `.mesh` files, changes appear once you click 3D View. It will reload meshes.

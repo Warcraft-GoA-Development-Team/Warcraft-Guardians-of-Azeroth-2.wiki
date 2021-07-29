@@ -11,11 +11,12 @@ A collection of different sources and guides that can help you.
 - [The Great Big Guide to EVERYTHING Paradox Graphics](https://docs.google.com/document/d/17knnrF_RzaVFo_s66360m7rCypSH6yMTymA8B0jpTog/edit), a very detailed guide, but it's made for HoI4 and Stellaris, but share many concepts with CK3. It will explain how you `properties` textures work. Using Blender.
 - [Youtube, From Blender to Crusader Kings III : complete process tutorial](https://www.youtube.com/watch?v=ZqXxbS0cRsM&list=PLbyLM76Mffqxfo5dnTf8ZHjBbogKpTh7e), shows how to stick the model to the character and make it work in-game. Using Blender.
 
+# Save Formats:
+- `.dds`: `DXT5` compression, with mipmaps
 
 # Small Tips
 - `Warcraft-Guardians-of-Azeroth-2\gfx\models\portraits` is a folder with all model meshes and textures.
   - Check `Warcraft-Guardians-of-Azeroth-2\.artist_resources\model bodies` if you need a model for designing clothes and headgears.
-- Decals are saved with DXT5 compression and mipmaps.
 - Don't go over...
   - 5000 polygons for clothes.
   - 2500 polygons for headgears.

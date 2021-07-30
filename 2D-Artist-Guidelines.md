@@ -77,7 +77,7 @@ Click _**Auto Input Levels**_, set _**White Output**_ to 125.
 
 </details>
 
-Open _**Filters > Blur > Gaussian Blur**_, set _**Size**_ to 25.
+Open _**Filters > Blur > Gaussian Blur**_, set _**Size**_ to 15.
 
 ### Innovation Icon
 In [GIMP](https://www.gimp.org/) choose _**Filters > Artistic > Oilify**_.

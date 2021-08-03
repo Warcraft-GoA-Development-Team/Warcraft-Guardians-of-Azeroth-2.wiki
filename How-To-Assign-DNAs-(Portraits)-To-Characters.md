@@ -1,5 +1,5 @@
 # Documentation:
-[GoA Portraits](https://docs.google.com/spreadsheets/d/1Cf0FGh_iNoyDsIwceDkL_Fr4B7_rOZKaa0QbzLNqmYQ/edit?usp=sharing), a spreadsheet of our historical characters, their DNAs, and information.
+- [GoA Portraits](https://docs.google.com/spreadsheets/d/1Cf0FGh_iNoyDsIwceDkL_Fr4B7_rOZKaa0QbzLNqmYQ/edit?usp=sharing), a spreadsheet of our historical characters, their DNAs, and information.
 - [Height Conversion](https://docs.google.com/spreadsheets/d/1FdPTeaHegaMOoimYUPWNuMl69vcJ6F-2vBmc1ZuxH3g/edit?usp=sharing), a spreadsheet that converts a lore height into a relative height that can be used in CK3 genes.
 
 # Guidelines:

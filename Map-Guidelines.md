@@ -21,3 +21,4 @@ Here we share guidelines and info sources for the map modding.
 - [Interactive WoW Map](https://wow.tools/maps), a tool that allows you to look at Azeroth from above.
 
 # Auto Nudge Settings
+WIP

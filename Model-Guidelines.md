@@ -18,7 +18,7 @@ A collection of different sources and guides that can help you.
 - `Warcraft-Guardians-of-Azeroth-2\gfx\models\portraits` is a folder with all model meshes and textures.
   - Check `Warcraft-Guardians-of-Azeroth-2\.artist_resources\model bodies` if you need a model for designing clothes and headgears.
 - Don't go over...
-  - 5000 polygons for clothes.
-  - 2500 polygons for headgears.
-  - 1500 polygons for on-map models.
+  - 7500 polygons for clothes.
+  - 5000 polygons for headgears.
+  - 2500 polygons for on-map models.
 - If you create a complex blend shape or animation for some race, consider splitting it into a few parts. Like instead of creating one blend shape for "orcish face", you create 3 genes: tusk, high nostril, long ear genes. This will allow using these genes in the future for other races and will add customization options.

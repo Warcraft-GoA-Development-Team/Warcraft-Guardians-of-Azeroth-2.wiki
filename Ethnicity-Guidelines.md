@@ -6,6 +6,7 @@ The first thing to mention, these files update on the change, so you don't have 
 
 # Documentations
 - [Height Conversion](https://docs.google.com/spreadsheets/d/1FdPTeaHegaMOoimYUPWNuMl69vcJ6F-2vBmc1ZuxH3g/edit?usp=sharing), a spreadsheet that converts a lore height into a relative height that can be used in CK3 genes.
+- [Beard and Hair Chance Conversion](https://docs.google.com/spreadsheets/d/1QpvHX6iFi-Jw0Pmms5KFPv7J1lmgWhNPcYh91ay0BHk/edit?usp=sharing), converts modifiers used in `bald_modifier` and `portrait_clean_shaven_clothing_modifier` to percent chances.
 
 # Scripted Values
 When you open such a file in any text editor like [Notepad++](https://notepad-plus-plus.org/downloads/), the first lines you will see are scripted values. They always start with `@`.

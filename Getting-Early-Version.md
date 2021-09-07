@@ -43,7 +43,7 @@ Install GitHub Desktop with the installer.
 
 7) Click _**Clone**_ and wait till the cloning is finished.
 8) Copy `Warcraft-Guardians-of-Azeroth-2.mod`, located in the just downloaded `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2` folder, to the `Crusader Kings III\mod` folder.
-9) Open the launcher, click Manage Mods or Add Mods, check Warcraft: Guardians of Azeroth Reforged.
+9) Open the launcher, click Manage Mods or Add Mods, check _**Warcraft: Guardians of Azeroth Reforged**_.
 
 <details>
 <summary>Images</summary>

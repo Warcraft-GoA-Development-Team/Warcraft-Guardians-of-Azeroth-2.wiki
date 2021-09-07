@@ -52,4 +52,4 @@ Install GitHub Desktop with the installer.
 
 </details>
 
-10) Done!
+10) At the end you have to have `Warcraft-Guardians-of-Azeroth-2` folder and `Warcraft-Guardians-of-Azeroth-2.mod` file in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod`. If you see them, the installation is done!

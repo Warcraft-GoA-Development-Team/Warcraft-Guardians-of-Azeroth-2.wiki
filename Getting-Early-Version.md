@@ -1,5 +1,5 @@
 As you may already know, we have a public Github repository from which you can download an early version of our mod. Here's how to go about it.
-Install GitHub Desktop with the installer.
+~~Install GitHub Desktop with the installer.~~
 
 1) Install [GitHub Desktop](https://desktop.github.com/) with the installer.
 2) Just skip the registration.
@@ -20,7 +20,7 @@ Install GitHub Desktop with the installer.
 
 </details>
 
-4) Click _**URL**_ and copy/paste in the following…
+4) Click _**URL**_ and copy/paste in the following:
 
 ```Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2```
 
@@ -32,7 +32,7 @@ Install GitHub Desktop with the installer.
 
 ```C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2```
 
-**ATTENTION!** There must be your user name instead of "User". Plus, don't forget that "Users" and "Documents" folders may be translated into the language of your OS.
+**ATTENTION!** There must be your user name instead of <User>. Plus, don't forget that "Users" and "Documents" folders may be translated into the language of your OS.
 
 <details>
 <summary>Images</summary>
@@ -44,7 +44,7 @@ Install GitHub Desktop with the installer.
 7) Click _**Clone**_ and wait till the cloning is finished.
 8) Copy `Warcraft-Guardians-of-Azeroth-2.mod`, located in the just downloaded `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2` folder, to the `Crusader Kings III\mod` folder.
 
-**ATTENTION!** At this point you have to have `Warcraft-Guardians-of-Azeroth-2` folder and `Warcraft-Guardians-of-Azeroth-2.mod` file in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod`. Check them to confirm you can do the next step.
+**ATTENTION!** At this point you have to have a `Warcraft-Guardians-of-Azeroth-2` folder and a `Warcraft-Guardians-of-Azeroth-2.mod` file in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod`. Check them to confirm you can do the next step.
 
 9) Open the launcher, click Manage Mods or Add Mods, check _**Warcraft: Guardians of Azeroth Reforged**_.
 

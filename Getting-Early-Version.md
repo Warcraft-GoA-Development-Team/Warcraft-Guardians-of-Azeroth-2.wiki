@@ -1,5 +1,4 @@
 As you may already know, we have a public Github repository from which you can download an early version of our mod. Here's how to go about it.
-~~Install GitHub Desktop with the installer.~~
 
 1) Install [GitHub Desktop](https://desktop.github.com/) with the installer.
 2) Just skip the registration.

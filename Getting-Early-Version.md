@@ -31,7 +31,7 @@ As you may already know, we have a public Github repository from which you can d
 
 ```C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2```
 
-**ATTENTION!** There must be your user name instead of <User>. Plus, don't forget that "Users" and "Documents" folders may be translated into the language of your OS.
+**ATTENTION!** There must be your user name instead of `User`. Plus, don't forget that "Users" and "Documents" folders may be translated into the language of your OS.
 
 <details>
 <summary>Images</summary>

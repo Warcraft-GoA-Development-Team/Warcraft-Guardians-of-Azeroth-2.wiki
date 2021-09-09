@@ -6,7 +6,7 @@ Here we share guidelines and info sources for the map modding.
 # Tips
 - In `heighmap.png`, the water level starts on 14 RGB.
 - To see `special_building` locators, you have to start the game normally and then open `map_editor` via the console command.
-- `heighmap.png` can be edited via any image editor like GIMP or Photoshop. It's useful when you need to overlap a map you're using as a reference. But be careful overlapping, proportions of our continents don't always fit the WoW.
+- `heighmap.png` can be edited via any image editor like GIMP or Photoshop. It's useful when you need to overlap a map you're using as a reference. But be careful overlapping. Proportions of our continents don't always fit the WoW.
 
 # Guidelines
 - Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!

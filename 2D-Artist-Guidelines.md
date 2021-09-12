@@ -1,5 +1,8 @@
 A collection of sources, tips, and styles for 2D Artists.
 
+# Documenation
+- [GoA Artwork](https://docs.google.com/spreadsheets/d/1-fybyGrv5ViCcQUJYkPCHtMCRZ4F87yt4mhrd2WH4Rk/edit?usp=sharing), a list of artworks used, their authors and status.
+
 # Tools
 - [Game Icons](https://game-icons.net/), a site with free game icons of any kind! Very useful!
 

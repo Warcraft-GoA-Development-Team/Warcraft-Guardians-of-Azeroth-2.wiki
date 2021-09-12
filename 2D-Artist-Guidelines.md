@@ -59,6 +59,7 @@ k_gnomeregan = { #Put title name from common\landed_titles\01_landed_titles.txt
 
 # Save Formats:
 - `.dds`: `DXT5` compression, with mipmaps
+- `.dds` screens/backgrounds, `DXT1` compression, without mipmaps
 
 # Styles:
 ### Lifestyle Tree Background

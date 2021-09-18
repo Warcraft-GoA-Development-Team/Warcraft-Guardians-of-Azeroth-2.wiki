@@ -5,5 +5,9 @@ WIP
 Actually, this is a reminder to myself (Zumbak).
 
 Use these grid settings to cut portrait GIFs.
+<details>
+<summary>Images</summary>
 
 ![](https://i.ibb.co/pRqb8Xn/image.png)
+
+</details>

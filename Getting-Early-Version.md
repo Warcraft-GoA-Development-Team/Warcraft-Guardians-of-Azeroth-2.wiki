@@ -41,7 +41,7 @@ As you may already know, we have a public Github repository from which you can d
 </details>
 
 7) Click _**Clone**_ and wait till the cloning is finished.
-8) Copy `Warcraft-Guardians-of-Azeroth-2.mod`, located in the just downloaded `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2` folder, to the `Crusader Kings III\mod` folder.
+8) _**Copy and paste**_ (do not _cut_ and paste!) `Warcraft-Guardians-of-Azeroth-2.mod`, located in the just downloaded `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2` folder, into the `Crusader Kings III\mod` folder.
 
 **ATTENTION!** At this point you have to have a `Warcraft-Guardians-of-Azeroth-2` folder and a `Warcraft-Guardians-of-Azeroth-2.mod` file in `C:\Users\<User>\Documents\Paradox Interactive\Crusader Kings III\mod`. Check them to confirm you can do the next step.
 

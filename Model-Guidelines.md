@@ -16,10 +16,26 @@ A collection of different sources and guides that can help you.
   - 4000 triangles for capes.
   - 2500 triangles for on-map models.
 
-# Save Formats:
+# Mesh Save Guidelines:
+
+![](https://i.ibb.co/mSh5b0s/image.png)
+P.S. It's based on Blender.
+
+# File Save Guidelines:
+We copy the vanilla saving style thus...
+- Models are in `Warcraft-Guardians-of-Azeroth-2\gfx\models`. There are subfolders for portraits, clothes, cloaks, etc. Portrait models must be separated from each other in folders.
+- Portrait file names must follow this format:
+  - `.asset`: `wc_<Path>.asset`
+  - `.mesh`: `wc_<Path>.mesh`
+  - Diffuse textures: `wc_<Path>_diffuse.dds`
+  - Normal textures: `wc_<Path>_normal.dds`
+  - Specular/properties textures: `wc_<Path>_properties.dds`
+
+The `Path` is a combination of every folder name in the path. For example, files in `male_cloaks\secular\western\royalty_01` are named `male_cloaks_secular_western_royalty_01`.
+
+# File Save Formats:
 - `.dds`: `DXT5` compression, with mipmaps
 
 # Small Tips
-- `Warcraft-Guardians-of-Azeroth-2\gfx\models\portraits` is a folder with all model meshes and textures.
-  - Check `Warcraft-Guardians-of-Azeroth-2\.artist_resources\model bodies` if you need a model for designing clothes and headgears.
+- Check `Warcraft-Guardians-of-Azeroth-2\.artist_resources\model bodies` if you need a model for designing clothes and headgears.
 - If you create a complex blend shape or animation for some race, consider splitting it into a few parts. Like instead of creating one blend shape for "orcish face", you create 3 genes: tusk, high nostril, long ear genes. This will allow using these genes in the future for other races and will add customization options.

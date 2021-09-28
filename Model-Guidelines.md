@@ -17,8 +17,19 @@ A collection of different sources and guides that can help you.
   - 2500 triangles for on-map models.
 
 # Mesh Save Guidelines:
+We copy the vanilla saving style thus...
+- The file should have one object with one mesh and one material. If the model is not a blendshape, you need a rig, a modifier with a link to the rig, vertex groups.
+- Names:
+  - Object: `<File Name>`
+  - Mesh: `<File Name>Shape`
+  - Material: `PDXmat_<File Name>Shape`
+
+<details>
+<summary>Images</summary>
 
 ![](https://i.ibb.co/mSh5b0s/image.png)
+
+</details>
 P.S. It's based on Blender.
 
 # File Save Guidelines:

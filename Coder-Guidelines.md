@@ -10,6 +10,7 @@ First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:M
 If you don't have permission, ping _**Zumbak#9042**_ on Discord.
 - [Class Ideas](https://docs.google.com/spreadsheets/d/1UcOVcs75KqBunSbeWrWMTXVXHhDHXvWAFeXfpnRtV9w/edit?usp=sharing), a list of class perk ideas.
 - [Balance Spreadsheet](https://docs.google.com/spreadsheets/d/18zS-FAte6nsejx7rpzSmVuioRXps3iWSvSkx_xRJSWI/edit?usp=sharing), a spreadsheet we use for balancing calculations. Feel free to open new lists.
+- [Racials stats](https://docs.google.com/spreadsheets/d/1pprKu272UxAwEJvSxuu-tTSI_dv2kVc1etiJL0FTgwY/edit?usp=sharing)
 - [Lifespan Values](https://docs.google.com/spreadsheets/d/1ViHdr4ZC96lhsJHr6ddTiYwWBi7BBr-5q0l-4fvD3mY/edit?usp=sharing), a spreadsheet mentioning values and lore used to set mode lifespans.
 - [GoA2 Dates](https://docs.google.com/spreadsheets/d/15ELE3HJDbZFQVKB6otOjgsDZwV-reZIlcAjJZZuuPxs/edit?usp=sharing), a spreadsheet of the dates of major events.
 

@@ -65,7 +65,7 @@ k_gnomeregan = { #Put title name from common\landed_titles\01_landed_titles.txt
 - `.dds`: `DXT1` compression, without mipmaps
 
 # Styles:
-### Lifestyle Tree Background
+## Lifestyle Tree Background
 In [GIMP](https://www.gimp.org/) choose _**Colours > Levels...**_
 
 <details>
@@ -86,7 +86,7 @@ Click _**Auto Input Levels**_, set _**White Output**_ to 125.
 
 Open _**Filters > Blur > Gaussian Blur**_, set _**Size**_ to 15.
 
-### Innovation Icon
+## Innovation Icon
 In [GIMP](https://www.gimp.org/) choose _**Filters > Artistic > Oilify**_.
 
 Use Default resettings except for _**Mask Radius**_ set to 2.
@@ -98,7 +98,7 @@ Use Default resettings except for _**Mask Radius**_ set to 2.
 
 </details>
 
-### Doctrine Icon
+## Doctrine Icon
 In [GIMP](https://www.gimp.org/) choose _**Filters > Blur > Gaussian Blur...**_.
 
 Set _**Size X**_ and _**Size Y**_ to 1.5.

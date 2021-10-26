@@ -9,12 +9,19 @@ A collection of different sources and guides that can help you.
 # Guidelines
 - [CK3 Wiki, 3d Models](https://ck3.paradoxwikis.com/3D_models), explains how CK3 handles models, link possible tools, and _**EXPORTERS**_, this is important.
 - [The Great Big Guide to EVERYTHING Paradox Graphics](https://docs.google.com/document/d/17knnrF_RzaVFo_s66360m7rCypSH6yMTymA8B0jpTog/edit), a very detailed guide, but it's made for HoI4 and Stellaris, but share many concepts with CK3. It will explain how you `properties` textures work. Using Blender.
-- [Youtube, From Blender to Crusader Kings III : complete process tutorial](https://www.youtube.com/watch?v=ZqXxbS0cRsM&list=PLbyLM76Mffqxfo5dnTf8ZHjBbogKpTh7e), shows how to stick the model to the character and make it work in-game. Using Blender.
+- [Youtube, From Blender to Crusader Kings III: complete process tutorial](https://www.youtube.com/watch?v=ZqXxbS0cRsM&list=PLbyLM76Mffqxfo5dnTf8ZHjBbogKpTh7e), shows how to stick the model to the character and make it work in-game. Using Blender.
 - Don't go over...
   - 7500 triangles for clothes.
   - 5000 triangles for headgears.
   - 4000 triangles for capes.
   - 2500 triangles for on-map models.
+
+# Clothing Guidelines:
+- Clothes and legwear should have fat and dwarf blendshape meshes in the same folder as the main models.
+- Check `Warcraft-Guardians-of-Azeroth-2\.artist_resources\model bodies` if you need a model for designing clothes and headgear.
+
+# Body and Head Guidelines:
+- If you create a complex blend shape or animation for some race, consider splitting it into a few parts. Like instead of creating one blend shape for "orcish face", you create 3 genes: tusk, high nostril, long ear genes. This will allow using these genes in the future for other races and will add customization options.
 
 # Mesh Save Guidelines:
 We copy the vanilla saving style thus...
@@ -46,7 +53,3 @@ The `Path` is a combination of every folder name in the path. For example, files
 
 # File Save Formats:
 - `.dds`: `DXT5` compression, with mipmaps
-
-# Small Tips
-- Check `Warcraft-Guardians-of-Azeroth-2\.artist_resources\model bodies` if you need a model for designing clothes and headgears.
-- If you create a complex blend shape or animation for some race, consider splitting it into a few parts. Like instead of creating one blend shape for "orcish face", you create 3 genes: tusk, high nostril, long ear genes. This will allow using these genes in the future for other races and will add customization options.

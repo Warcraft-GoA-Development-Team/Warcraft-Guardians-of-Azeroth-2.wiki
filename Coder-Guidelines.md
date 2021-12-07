@@ -1,6 +1,8 @@
 Here we explain some advanced guidelines for editing text files for the coders.
 
-First, I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:Modding) for the subject you work on.
+# Basic Guidelines:
+- I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:Modding) for the subject you work on.
+- Check [Triggers](https://ck3.paradoxwikis.com/Triggers) and [Effects](https://ck3.paradoxwikis.com/Effects) to understand conditional logic and possible commands.
 
 # Tools:
 - You may use Notepad++ for scripting. In these [Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.

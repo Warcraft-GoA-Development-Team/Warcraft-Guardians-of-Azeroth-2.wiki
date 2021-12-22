@@ -15,7 +15,7 @@ Here we share guidelines and info sources for the map modding.
 - `colormap.dds` allows to color textures to make regions with unique colors like red deserts of Durotar or Badlands.
 - We don't base our mountain ranges on WoW. They exist there for the gameplay reason of separating quest locations. Mountains in CK3 isolate realms and hurt game dynamics and shouldn't be welcome.
 - Don't make tress of high density. They make the game lag when you look at it so players are forced to disable trees at all.
-- Due to you working on the same images, there must be only one WIP terrain branch. This is done to avoid conflicts.
+- **DUE TO YOU WORKING ON THE SAME IMAGES, THERE MUST BE ONLY ONE WIP TERRAIN BRANCH. THIS IS DONE TO AVOID CONFLICTS. ASK YOUR TEAMMATES FOR THE CURRENT WIP TERRAIN BRANCH.**
 
 
 # Tools

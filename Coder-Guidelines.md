@@ -83,6 +83,7 @@ female_names = {
 
 # Event Guidelines:
 - Try to name [Event Namespaces](https://ck3.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For example, the namespace of `wc_third_war_events.txt` is `WCTHW`.
+- Before making an event chain, make and show your plan to team leads. Both others and you should understand your design before you start working on it. It may be in text format on [GitHub Issues](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/issues/new/choose) or [Google Docs](https://docs.google.com/document/u/0/). Example, [Arthas' Event Chain](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/issues/777).
 
 # History Guidelines
 ### Character

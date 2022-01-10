@@ -3,8 +3,8 @@ Here we explain our guidelines about tweaking the localization.
 First, I advise you to visit the [Localization](https://ck3.paradoxwikis.com/Localization) on CK3 wiki. It explains how localization files work.
 
 # Guidelines:
-1. **TRY TO** add new localization at the end of the file.
-2. **TRY TO** to write the localization of decision names, modifier names, event titles, trait names etc. while following these rules:
+1. Add new localization at the end of the file.
+2. Write the localization of decision names, modifier names, event titles, trait names etc. while following these rules:
    - Capitalize nouns, verbs and adjectives. Example: `Use Poisonous Gas`, `Conjured Food for Poor`.
    - Skip articles:
      - Except `the` article when it is the only object in the world or a proper noun.

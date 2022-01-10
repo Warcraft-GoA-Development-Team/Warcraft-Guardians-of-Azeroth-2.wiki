@@ -8,7 +8,7 @@ A collection of sources, tips, and styles for 2D Artists.
 
 # CoA Workflow
 1) Open the work directory, `Warcraft-Guardians-of-Azeroth-2\gfx\coat_of_arms\colored_emblems`.
-2) Create a image file, `.dds` format, 512x512 pixels.
+2) Create an image file, 512x512 pixels.
 3) Every CoA has 3 colors: blue, cyan, and magenta defined in HSV format, **NOT RGB**. You're free to change V, the value, it will allow you to create shadows and light.
   - Blue, 240H, 100S, 50V, the 1st color.
   - Cyan, 150H, 100S, 100V, the 2nd color.
@@ -25,6 +25,9 @@ A collection of sources, tips, and styles for 2D Artists.
 
 ![](https://i.ibb.co/4jjsQQz/coa-mask.png)
 </details>
+
+5) Save it in the work directory, in `.dds` format.
+6) Implement it in-game using [CoA Tips]() or call a coder.
 
 # CoA Tips
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.

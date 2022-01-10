@@ -27,7 +27,7 @@ A collection of sources, tips, and styles for 2D Artists.
 </details>
 
 5) Save it in the work directory, in `.dds` format.
-6) Implement it in-game using [CoA Tips]() or call a coder.
+6) Implement it in-game using [CoA Tips](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/2D-Artist-Guidelines#coa-tips) or call a coder.
 
 # CoA Tips
 - [Coat of Arms Modding](https://ck3.paradoxwikis.com/Coat_of_arms_modding), a full guide to adding new CoAs for dynasties or titles.

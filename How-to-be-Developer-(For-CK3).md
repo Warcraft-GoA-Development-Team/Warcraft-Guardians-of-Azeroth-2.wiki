@@ -1,9 +1,14 @@
 If you're a new developer, read step by step to the _**Guidelines**_ section. We explain how to set the mod and how we work on GitHub. The _**Guidelines**_ have information about working in different fields of the mod and can be read along the way (during working).
 
-# What we need from developers?
+# What do we need from developers?
 - Be active in the dev chats so we can give feedback and help you!
 - [Pick Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) so we're always busy and progressing!
 - [Create Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) for yourself and others. If you have a vision of the mod, it's very welcome!
+
+# Developer Workflow (In Short)
+- [Pick Task](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) or [Create Task](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) for yourself
+- Work-work
+- Open [Pull Request
 
 # GitHub
 First, to understand how GitHub works, I would recommend reading [This](https://guides.github.com/introduction/flow/).

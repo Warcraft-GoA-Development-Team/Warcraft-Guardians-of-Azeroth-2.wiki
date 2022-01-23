@@ -7,8 +7,13 @@ If you're a new developer, read step by step to the _**Guidelines**_ section. We
 
 # Developer Workflow (In Short)
 - [Pick Task](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) or [Create Task](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) for yourself
+- Open [Branch](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#opening-branch-and-pr)
 - Work-work
-- Open [Pull Request
+- Open [Pull Request](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#opening-branch-and-pr)
+- Request review from `CK3 Testers`
+- Get approval
+- Merge the PR
+- Repeat
 
 # GitHub
 First, to understand how GitHub works, I would recommend reading [This](https://guides.github.com/introduction/flow/).

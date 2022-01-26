@@ -86,6 +86,7 @@ A2 - There are problems with the `path` inside the `.mod` file.
 `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2.mod`
 by opening the file with a notepad to
 `path="C:/Users/<User>/Documents/Paradox Interactive/Crusader Kings III/mod/Warcraft-Guardians-of-Azeroth-2"`
+
 2.2 - If you have any not standard English characters in the username, such as Cyrillic script, Chinese characters or even letters like á, č, è, and so on, then create a GitHub folder in your C: drive and move the mod folder to it, so the end path for the mod folder would be `C:/GitHub/Warcraft-Guardians-of-Azeroth-2`.
 Manually change the `path` line in
 `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2.mod`

@@ -56,11 +56,7 @@ As you may already know, we have a public Github repository from which you can d
 
 10) Done!
 
-
-***
-
-
-**Troubleshooting**:
+# Troubleshooting
 
 Q1 - I don't see the mod in the launcher.
 

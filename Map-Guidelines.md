@@ -10,8 +10,9 @@ Here we share guidelines and info sources for the map modding.
 
 # Important Rules
 - Due to you working on the same images, _**THERE MUST BE ONLY ONE WIP TERRAIN BRANCH**_. This is done to avoid conflicts. _**ASK YOUR TEAMMATES FOR THE CURRENT WIP TERRAIN BRANCH.**_
-- You must _**Commit**_ your changes right after you make them. This is done to avoid conflicts with other cartographers.
+- You must _**Commit**_ and _**Push**_ your changes right after you make them. This is done to avoid conflicts with other cartographers.
 - You must _**Fetch**_ and _**Pull**_ changes before starting work. This is done to avoid conflicts with other cartographers.
+- Make sure you don't work on the map at the same time. Ask other cartographers if they have unpushed changes.
 
 # Guidelines
 - Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!

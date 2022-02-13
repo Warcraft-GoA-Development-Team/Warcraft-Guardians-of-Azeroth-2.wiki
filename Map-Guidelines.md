@@ -8,8 +8,12 @@ Here we share guidelines and info sources for the map modding.
 - To see `special_building` locators, you have to start the game normally and then open `map_editor` via the console command.
 - `heighmap.png` can be edited via any image editor like GIMP or Photoshop. It's useful when you need to overlap a map you're using as a reference. _**BUT**_ be careful overlapping. Proportions of our continents don't always fit the WoW.
 
-# Guidelines
+# Important Rules
 - Due to you working on the same images, _**THERE MUST BE ONLY ONE WIP TERRAIN BRANCH**_. This is done to avoid conflicts. _**ASK YOUR TEAMMATES FOR THE CURRENT WIP TERRAIN BRANCH.**_
+- You must _**Commit**_ your changes right after you make them. This is done to avoid conflicts with other cartographers.
+- You must _**Fetch**_ and _**Pull**_ changes before starting work. This is done to avoid conflicts with other cartographers.
+
+# Guidelines
 - Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!
 - [Map Modding](https://ck3.paradoxwikis.com/Map_modding), explains how to tweak pretty much every part of the map, but if you have questions, feel free to ask the team.
 - Using the [Debug Mode](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) and clicking _**Reload Textures**_ in the console, you can reload files like `colormap.dds`.

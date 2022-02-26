@@ -214,3 +214,12 @@ That should be more or less done.
 ![image](https://user-images.githubusercontent.com/46576860/155841962-0e393887-1f67-46fd-9bac-dcb122d59070.png)
 
 </details>
+
+Don't forget about asking other people's opinions about the result, because it's actually really easy to miss some obvious details while working on the whole image.
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155849612-b1a5e5e9-4c6f-46ff-a818-d62fd0a2ba45.png)
+
+</details>

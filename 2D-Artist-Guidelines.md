@@ -116,3 +116,101 @@ Use Default resettings except for _**Mask Radius**_ set to 2.
 In [GIMP](https://www.gimp.org/) choose _**Filters > Blur > Gaussian Blur...**_.
 
 Set _**Size X**_ and _**Size Y**_ to 2.5.
+
+## Artifact Icon
+
+By MemeWizard, ping me if you have questions or want me to do icon
+I'll be using [GIMP](https://www.gimp.org/) to make them
+
+Firstly, lets try to remove one dimension from the model and make icon more 2D-like
+
+Lock the alpha layer and Filter->Artistic->Oilify the image to remove superfluous details.
+Use whatever "mask radius" that you think looks good and maximize "exponent" and "number of intensities" to make image less blurry and more sharp.
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155742829-e792f58c-7069-4220-891c-79d5d726f504.png)
+![image](https://user-images.githubusercontent.com/46576860/155743227-4098114d-dc5a-4bed-9ee2-cc63e77e8161.png)
+
+</details>
+
+Use Filter->Artistic->Cartoon or Filter->Enchance->Sharpen to add cartoon-like black line
+No exact values, play with it until it's enough, add it or not depending on how it looks
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155744591-39f91435-0759-4303-aeab-70e688fdc4db.png)
+
+</details>
+
+Grab an icon from `\game\gfx\interface\icons\artifact` and use colour->Brightness-contrast to set it similar brightness level
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155745582-53e604fd-fe94-44e3-ad8a-4c44e853a0a2.png)
+
+</details>
+
+Use unified transform tool (and flip tool, if necessary) and size them down to the artifact size.
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155746111-ac7ad3c4-c673-4f7c-8fa7-0b2f90da19bd.png)
+
+</details>
+
+Use paintbrush tool and ctrl+click to pick colours and smudge tool to remove light reflections where they looks weird.
+Use Colors->Colorize to change parts color to make it looks more simplistic.
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155839347-14ca3eea-1faf-4e08-a025-14bcabaea2e5.png)
+
+</details>
+
+Use 1-2 pixel wide paintbrush tool with black (and smudge tool) or darker variations of colours to highlight important parts
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155841024-e2cc48ae-a1f4-4026-a018-54db9932a3e5.png)
+
+</details>
+
+Create black outline
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155841370-9897a9f1-96d7-4157-8858-16578c7c2e77.png)
+![image](https://user-images.githubusercontent.com/46576860/155841692-acbc5af0-ca24-4464-8a86-9bff041cfafb.png)
+![image](https://user-images.githubusercontent.com/46576860/155841728-5a337c12-cf22-4b90-96a3-cf6017cbe79d.png)
+![image](https://user-images.githubusercontent.com/46576860/155841749-48555df3-17ea-4a07-b70c-8b4df7e0fdab.png)
+
+</details>
+
+Create gold outline
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155841370-9897a9f1-96d7-4157-8858-16578c7c2e77.png)
+![image](https://user-images.githubusercontent.com/46576860/155841692-acbc5af0-ca24-4464-8a86-9bff041cfafb.png)
+![image](https://user-images.githubusercontent.com/46576860/155841917-27a54410-c483-4b5b-bee3-504988b5b334.png)
+![image](https://user-images.githubusercontent.com/46576860/155841928-fd6427bc-88d8-4b55-bfe7-3bd66d58a3a8.png)
+
+</details>
+
+That should be more or less done.
+
+<details>
+<summary>Images</summary>
+
+![image](https://user-images.githubusercontent.com/46576860/155841962-0e393887-1f67-46fd-9bac-dcb122d59070.png)
+
+</details>

@@ -215,7 +215,7 @@ That should be more or less done.
 
 </details>
 
-Don't forget about asking other people's opinions about the result, because it's actually really easy to miss some obvious details while working on the whole image.
+Don't forget about asking other people's opinions about the result, because it's actually really easy to miss some obvious details while working on other details or the whole image.
 
 <details>
 <summary>Images</summary>

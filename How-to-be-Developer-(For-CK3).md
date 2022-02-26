@@ -84,7 +84,6 @@ Before starting work, I would recommend you to read the guidelines for your fiel
 
 ## Coder
 - [Coder Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines), your main guidelines.
-- [How to Add Provinces](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-Add-Provinces), if you don't mind drawing (you don't need art skills) new provinces.
 
 ## 3D Artist
 - [Model Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines), a bunch of sources on how to make the models for Paradox games. If something isn't clear, feel free to ask the team!

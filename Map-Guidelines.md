@@ -17,6 +17,7 @@ Here we share guidelines and info sources for the map modding.
 # Guidelines
 - Your main tool is the [In-Game Map Editor](https://ck3.paradoxwikis.com/Map_modding#Getting_Started), your main goal is to make Azeroth pretty!
 - [Map Modding](https://ck3.paradoxwikis.com/Map_modding), explains how to tweak pretty much every part of the map, but if you have questions, feel free to ask the team.
+- [How to Add Provinces](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-Add-Provinces), if you don't mind drawing (you don't need art skills) new provinces.
 - Using the [Debug Mode](https://ck3.paradoxwikis.com/Console_commands#Debug_mode) and clicking _**Reload Textures**_ in the console, you can reload files like `colormap.dds`.
 - `colormap.dds` allows to color textures to make regions with unique colors like red deserts of Durotar or Badlands.
 - We don't base our mountain ranges on WoW. They exist there for the gameplay reason of separating quest locations. Mountains in CK3 isolate realms and hurt game dynamics and shouldn't be welcome.

@@ -194,7 +194,7 @@ Create black outline
 
 </details>
 
-Create gold outline
+Create gold (cec9a1) outline
 
 <details>
 <summary>Images</summary>

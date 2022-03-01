@@ -194,7 +194,7 @@ Create black outline
 
 </details>
 
-Create gold (cec9a1) outline
+Create gold (cec9a1) outline if it is a unique artifact
 
 <details>
 <summary>Images</summary>

@@ -4,6 +4,7 @@ Here we explain some advanced guidelines for editing text files for the coders.
 - I advise you to search the [Wiki](https://ck3.paradoxwikis.com/Category:Modding) for the subject you work on.
 - Check [Triggers](https://ck3.paradoxwikis.com/Triggers) and [Effects](https://ck3.paradoxwikis.com/Effects) to understand conditional logic and possible commands.
 - Almost every CK3 folder contains documentation by Paradox in `.info` file type. It can be opened with any text editor.
+- Often you have to search text files for culture names, characters, etc. We use [Total Commander](https://www.ghisler.com/download.htm) for it.
 
 # Tools:
 - You may use Notepad++ for scripting. In these [Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.

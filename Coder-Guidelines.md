@@ -8,7 +8,7 @@ Here we explain some advanced guidelines for editing text files for the coders.
 # Tools:
 - You may use Notepad++ for scripting. In these [Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
 - Some useful tools like Visual Studio are mentioned in the [Modding](https://ck3.paradoxwikis.com/Modding#Tips_.26_guidelines).
-- Often you have to search text files for culture names, characters, etc. We use [Total Commander](https://www.ghisler.com/download.htm) for it.
+- Often you have to search text files for culture names, characters, etc. We use [Total Commander](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Total-Commander) for it.
 
 # Documentations:
 If you don't have permission, ping _**Zumbak#9042**_ on Discord.

@@ -1,6 +1,6 @@
 Often you have to search text files for culture names, characters, etc. We use [Total Commander](https://www.ghisler.com/download.htm) for it.
 
-After you install it, locate the mod folder in the right window of Total Commander.
+After you install it, locate the mod folder in the left window of Total Commander.
 <details>
 <summary>Image</summary>
 

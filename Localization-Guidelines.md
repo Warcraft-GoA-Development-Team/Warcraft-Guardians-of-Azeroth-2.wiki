@@ -15,9 +15,7 @@ First, I advise you to visit the [Localization](https://ck3.paradoxwikis.com/Loc
 4. Don't change `localization\english\wc_custom_titles_l_english.yml`. It's a generated file. If you want to override localization from it, add it into `localization\replace\english\wc_title_replacements_l_english.yml`. If you work on other language translation, you don't need to copy the `wc_title_replacements` file because you may just copy the `wc_custom_titles` file.
 5. Don't move the existing localization lines.
 6. If you change the line, increment its index, the number after `:`. It's done to keep all different languages up to date. If the English line has a bigger index than the German line, it means the German line needs to be updated.
-7. You can use [Meld](https://meldmerge.org/) with custom `".*` text filter to update your translations to a new index version <details> <summary>Image</summary> 
-![image](https://user-images.githubusercontent.com/46576860/160919716-77a386d5-8828-4514-806c-8268711f1da8.png)
-  </details>
+7. You can use [Meld](https://meldmerge.org/) with custom `".*` text filter to update your translations to a new index version <details><summary>Image</summary> ![image](https://user-images.githubusercontent.com/46576860/160919716-77a386d5-8828-4514-806c-8268711f1da8.png) </details>
 8. We use _**American English**_.
 
 # Tips

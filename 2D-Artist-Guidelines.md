@@ -115,7 +115,7 @@ Use Default resettings except for _**Mask Radius**_ set to 2.
 ## Doctrine Icon
 In [GIMP](https://www.gimp.org/) choose _**Filters > Blur > Gaussian Blur...**_.
 
-Set _**Size X**_ and _**Size Y**_ to 2.5.
+Set _**Size X**_ and _**Size Y**_ to `1`.
 
 ## Artifact Icon
 

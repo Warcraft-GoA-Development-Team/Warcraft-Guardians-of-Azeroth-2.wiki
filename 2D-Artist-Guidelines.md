@@ -19,7 +19,8 @@ A collection of sources, tips, and styles for 2D Artists.
 ![](https://i.imgur.com/o6jFxlW.png)
 </details>
 
-4) To make sure your CoA is visible, try to fit (so it touches the black borders and a few pixels beyond if you want) it in this mask. At the same time, it should be centered around the image center.
+4) To make sure your CoA is visible, try to fit it in this mask so it touches the black borders. At the same time, it should be centered around the image center.
+Note: Due to the bottom being cropped badly, you may make so the lowest part of the icon touches the lowest black border.
 <details>
 <summary>Mask</summary>
 

@@ -37,7 +37,7 @@ entity = {
 </details>
 
 3. Open to `gfx\portraits\accessories\wc_races.txt`, add something like:
-
+<details>
 <summary>Example</summary>
 
 ```
@@ -53,6 +53,7 @@ lichking = { # Name of accesory
 </details>
 
 4. Open `common\genes\wc_genes_static_models.txt`, add something like inside `static_model` block:
+<details>
 <summary>Example</summary>
 
 ```
@@ -70,6 +71,7 @@ static_nerzhul = {           # Name of template to be used as reference
 </details>
 
 5. Open `gfx\portraits\portrait_modifiers\wc_race_portrait_modifiers.txt`, add something like inside `static_model` block:
+<details>
 <summary>Example</summary>
 
 ```

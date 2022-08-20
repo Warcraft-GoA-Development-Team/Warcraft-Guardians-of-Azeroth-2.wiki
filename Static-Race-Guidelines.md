@@ -92,14 +92,16 @@ static_cthrax = {
 	}	
 	weight = {
 		base = 0
-		modifier = { # Makes the character 100% have this model if it has creature_cthraxxi trait
-			add = 100
-			is_race_no_gene_trigger = { RACE = creature_cthraxxi }
+		modifier = {
+			add = 100                                               # Character will have this modifier 100% if trigger is meant
+			is_race_no_gene_trigger = { RACE = creature_cthraxxi }  # Returns true if character has this trait
 		}
 	}
 }
 ```
 
 </details>
+
+6. Open `common\scripted_triggers\wc_portrait_triggers.txt`, add the same `is_race_no_gene_trigger` trigger in `has_no_portrait_trigger`. It will make sure the character has transparent body.
 
 

@@ -1,5 +1,5 @@
 # Documentation:
-- [GoA2 Portraits](https://docs.google.com/spreadsheets/d/1Cf0FGh_iNoyDsIwceDkL_Fr4B7_rOZKaa0QbzLNqmYQ/edit?usp=sharing), a spreadsheet of our historical characters, their DNAs, and other information. (Note: Character Designers need to contact [@ercarp](https://github.com/ercarp) on Discord to gain access to editing the spreadsheet.)
+- [GoA2 Portraits](https://docs.google.com/spreadsheets/d/1Cf0FGh_iNoyDsIwceDkL_Fr4B7_rOZKaa0QbzLNqmYQ/edit?usp=sharing), a spreadsheet of our historical characters, their DNAs, and other information. (**Note**: Character Designers need to contact [@ercarp](https://github.com/ercarp) on Discord to gain access to editing the spreadsheet.)
 - [PureRef](https://www.pureref.com/) is a useful tool for compiling reference images, especially if you have more than one monitor.
 
 # Guidelines:

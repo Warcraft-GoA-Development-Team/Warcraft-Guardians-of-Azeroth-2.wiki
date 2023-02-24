@@ -91,5 +91,7 @@ female_names = {
 - ID templates:
   - If you add a placeholder/random-generated character, use this: `<culture><Some Number>`.
   - If you add a historical character, use its name in lower-case, with `_` instead of spaces and without special symbols like: `jakrazet`.
+ - Balancing
+  - When designing a new character, assign a maximum of 3 traits and keep the sum of attribute points at or below 30.
 ### Title 
 - Don't force governments in the history files (like `government = feudal_government`). It's bad! It makes you not able to use your own holdings. If you really want to change the government, change the holdings they own instead.

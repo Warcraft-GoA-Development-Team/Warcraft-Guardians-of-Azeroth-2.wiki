@@ -91,7 +91,7 @@ instead of `C:/Users/<User>/Documents/Paradox Interactive/Crusader Kings III/mod
 
 Q2 - The vanilla game launches when I select the mod/I can't select the mod in the launcher.
 
-A2 - There are problems with the `path` inside the `.mod` file.
+A2 - There are problems with the `path` inside the `.mod` file or you have other version of the mod installed.
 
 2.1 - Manually change the `path` line in
 `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2.mod`
@@ -130,6 +130,8 @@ Manually change the `path` line in
 `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2.mod`
 by opening the file with a notepad to
 `C:/GitHub/Warcraft-Guardians-of-Azeroth-2"`
+
+2.3 - If you have another version of the mod i.e., you have the mod from Steam Workshop installed, remove it as it will conflict with the github version.
 
 Q3 - The game crashes when I try to select a ruler
 

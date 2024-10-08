@@ -85,14 +85,14 @@ Ping _**CK3 Tester**_ in the `ck3-testing` channel of our Discord to notify the 
 It is as follows: `feat/<type>/<name>` for features or `fix/<type>/<name>` for fixes. It is case insensitive.
 
 Type is one of the following:
-`mixed` for branches containing more than one type
-`code`
-`2D`
-`3D`
-`map`
-`char` for character design
-`l10n` (short for localization) for translation
-`magic` for magic branches
+`mixed` for branches containing more than one type  
+`code` for code (both PDX Script and Shaders unrelated to the other categories)  
+`2D` for 2D art  
+`3D` for 3D art  
+`map` for map  
+`char` for character design  
+`l10n` (short for localization) for translation  
+`magic` for magic branches  
 
 A branch where you have added a bunch of Stormwind human character DNAs might therefor be named `feat/char/new-stormwind-dna` 
 

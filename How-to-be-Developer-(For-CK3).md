@@ -67,6 +67,8 @@ Finally, once you feel you want to work on this issue, assign yourself by clicki
 # Opening Branch and PR
 We separate features from each other on things called [Branches](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/managing-branches). So once you take some task, you can open a new branch for it or switch to an existing one.
 
+***We now have an enforced [Naming Scheme](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#branch-naming-scheme)***
+
 Once you feel like your branch is done, find it in the [Branch List](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/branches), open a [Pull Request](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/creating-an-issue-or-pull-request#creating-a-pull-request), write the changelog (it should be short and detailed enough), request reviews from the `CK3 Testers`, assign yourself and relevant labels, and create the PR.
 
 <details>
@@ -77,6 +79,22 @@ Once you feel like your branch is done, find it in the [Branch List](https://git
 </details>
 
 Ping _**CK3 Tester**_ in the `ck3-testing` channel of our Discord to notify the testers we have a new PR to test.
+
+# Branch Naming Scheme
+***As of 17/09/2024 we now have an enforced naming scheme for all branches!***   
+It is as follows: `feat/<type>/<name>` for features or `fix/<type>/<name>` for fixes. It is case insensitive.
+
+Type is one of the following:
+`mixed` for branches containing more than one type
+`code`
+`2D`
+`3D`
+`map`
+`char` for character design
+`l10n` (short for localization) for translation
+`magic` for magic branches
+
+A branch where you have added a bunch of Stormwind human character DNAs might therefor be named `feat/char/new-stormwind-dna` 
 
 # Guidelines
 Before starting work, I would recommend you to read the guidelines for your field. It has the information you will need.

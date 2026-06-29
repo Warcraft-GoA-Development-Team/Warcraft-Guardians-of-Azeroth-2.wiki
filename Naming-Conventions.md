@@ -1,8 +1,7 @@
 Following is a description of our code naming practices. These procedures are in place in order to keep our code aesthetic, readable, and cohesive. Some older code does not conform to these standards. An audit will eventually be carried out to rename files, namespaces, and objects that violate conventions. The most important and widely followed conventions are for Files and Namespaces. Anything that is "suggested" will not be strictly enforced at code review unless it is causing confusion or a bug.
 
 # Files 
-- Filenames begin with the prefix `wc_` in order to distinguish them from vanilla files and source files gathered from other mods (with permission), proceeding from there in snake case.
-- Capital letters should not be used.
+- Filenames begin with the prefix `wc_` in order to distinguish them from vanilla files and source files gathered from other mods (with permission), proceeding from there in snake case. Capital letters should not be used.
   - Example: `wc_arcane_magic_effects.txt`
 
 # Namespaces

@@ -101,7 +101,9 @@ Before starting work, I would recommend you to read the guidelines for your fiel
 - [Github and General Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Github-and-General-Guidelines), guidelines explaining how to search files and commit to GitHub.
 
 ## Coder
-- [Coder Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines), your main guidelines.
+Follow the naming conventions and code style as below:
+- [Naming Conventions](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Naming-Conventions) - our most up to date guidelines for naming conventions.
+- [Coder Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Coder-Guidelines) - older but still relevant guidelines from our founder.
 
 ## 3D Artist
 - [Model Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/Model-Guidelines), a bunch of sources on how to make the models for Paradox games. If something isn't clear, feel free to ask the team!

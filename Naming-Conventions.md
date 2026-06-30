@@ -2,7 +2,7 @@ Following is a description of our code naming practices. These procedures are in
 
 ## Snake Case
 The basic element of formatting that you will need to know is “snake case”. Snake case means writing out full words in lowercase with spaces replaced by an underscore. 
-- Example: This sentence is in snake case. -> `this_sentence_is_in_snake_case`
+- Example: This sentence is in snake case. = `this_sentence_is_in_snake_case`
 
 Where they are absolutely necessary, abbreviations should not be separated. 
  

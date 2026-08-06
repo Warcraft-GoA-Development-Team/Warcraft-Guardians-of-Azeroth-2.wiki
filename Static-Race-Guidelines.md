@@ -70,32 +70,30 @@ static_nerzhul = {           # Name of template to be used as reference
 
 </details>
 
-5. Open `gfx\portraits\portrait_modifiers\wc_race_portrait_modifiers.txt`, add something like inside `static_model` block:
+5. Open `gfx\portraits\trait_portrait_modifiers\wc_race_portrait_modifiers.txt`, add something like inside `static_model` block:
 <details>
 <summary>Example</summary>
 
 ```
 static_cthrax = {
-	dna_modifiers = {
-		accessory = { # This part forces character to wear our model
+	trigger = {
+		has_cthraxxi_portrait_trigger = yes # Returns true if character has this trait
+	}
+        dna_modifiers = {
+		human = {
+                   accessory = { # This part forces character to wear our model
 			mode = add
 			gene = static_model                                      # Gene type
 			template = static_cthrax                                 # Reference to gene template
 			range = { 0 1 } # For the randomness to work correctly   # If gene has a few variations, it sets random range
-		}
-		morph = { # This part forces character to be giant, different genes can be used
+		    }
+		    morph = { # This part forces character to be giant, different genes can be used
 			mode = modify
 			gene = gene_height
 			template = giant_height
 			value = 1
-		}
-	}	
-	weight = {
-		base = 0
-		modifier = {
-			add = 100                                               # Character will have this modifier 100% if trigger is meant
-			is_race_no_gene_trigger = { RACE = creature_cthraxxi }  # Returns true if character has this trait
-		}
+		    }
+              }
 	}
 }
 ```

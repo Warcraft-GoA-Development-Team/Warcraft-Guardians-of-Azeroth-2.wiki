@@ -34,3 +34,27 @@ Where they are absolutely necessary, abbreviations should not be separated.
   - Example: calling an effect that secretly marries two characters -> `secretly_marry_to { SPOUSE = scope:tauren_hottie }`
 - If the script object contains multiple parameters, mention of the parameter should be capitalized in the name.
   - Example: calling an effect that creates an artifact with magic -> `create_ARTIFACT_with { MAGIC_TYPE: shadow ARTIFACT: sword }`
+
+# Localization
+Localization keys consist of phrases separated by `_` chained with suffixes using `.` for readability and orderliness. Within a localization file, keys should ONLY be used to In the case where a localization key does not correspond directly to an object (ie tooltip keys, custom localization, etc) the localization key should be named according to the object or other code it is localizing and should be unified to other nearby localization elements. 
+- Localization files follow similar whitespace rules as `txt` files except that tabs can be considered to consist of a single space.
+- Vanilla localization sometimes has a versioning number following the colon separating the value from the key. Do not replicate this unless all other localization in the file has it, in order to be consistent.
+
+## Common Localization Key Types
+Where localizations cannot be expected to match an automatically generated key, or explicitly are required to have a key:
+- Tooltips: Should contain the suffix `tt`
+- Descriptions: Should contain the suffix `desc`
+- Names: Should contain the suffix `name` (note: not character names)
+- Titles: Should contain the suffix `title`
+- Event Options: Should contain the suffix `opt`
+
+## Event Localization
+- Structure should begin with the event id 
+- Following that should be the key type suffix
+  - If the key type suffix is `opt` and there are multiple options, this should be followed by an ordinal suffix:`a` for the first option and continuing alphabetically from there. 
+- Next a descriptor or series of descriptors should follow distinguishing multipart or nested localizations.
+
+examples: 
+- `forsaken.1004.desc.vassal` -> the description used for forsaken 1005 when the root is a vassal
+- `wc_horde_invasion.2901.opt.horde_shaman` -> the localization for the first and only option in wc_horde_invasion.2901 when root is a horde vassal following shamanism
+- `wc_horde_invasion.3007.c.blackrock_mountain_holder` -> the localization for the third option in wc_horde_invasion.3007 when the root is the holder of blackrock mountain
